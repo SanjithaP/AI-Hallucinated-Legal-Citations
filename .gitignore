@@ -1,0 +1,22 @@
+# secrets - never commit
+courtlistener_token.txt
+*.token
+.env
+
+# environments and caches
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# experiment tracking (regenerate with scripts/12_log_experiments_mlflow.py)
+scripts/mlruns/
+scripts/mlflow.db
+mlruns/
+mlflow.db
+
+# downloaded court documents (re-download with scripts/02_download_documents.py)
+scripts/data/raw_docs/
+
+# scratch
+scripts/_to_delete/
