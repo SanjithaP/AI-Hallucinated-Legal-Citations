@@ -5,6 +5,7 @@ Experiments created:
   1. extraction            v1 / v2 / v3 scored on the SAME held-out half of the cases (odd case numbers)
   2. fake_citation_labeler rule / Llama 3.2 3B / Llama 3.1 8B / classifier, scored on the labeled citations
   3. citation_verification counts from the CourtListener run and the flagger
+  (extraction also gets the step-19 supervised model and the rules on the same test cases)
 
 Run:    python3 12_log_experiments_mlflow.py
 View:   mlflow ui --backend-store-uri sqlite:///mlflow.db        (then open http://127.0.0.1:5000)
@@ -63,6 +64,34 @@ def log_extraction():
                 })
                 mlflow.log_artifact(path)
             print(f"logged extraction {name} / {split}: n={len(sub)} type F1 {s['type_f1'][2]:.3f}")
+
+    # cases added after the first 150 (never used for tuning): a clean extra test set
+    new_path = EX + "extracted_fields_v3_new_llama3.2.csv"
+    if Path(new_path).exists():
+        ex = v.load_csv(new_path)
+        sub = []
+        for r in ex:
+            try:
+                i = int(r["source_file"].split("_")[0])
+            except (ValueError, IndexError):
+                continue
+            if i >= 150 and i < len(idx):
+                sub.append((idx[i], r))
+        if sub:
+            s = v.score(sub)
+            with mlflow.start_run(run_name="v3_new_cases"):
+                mlflow.log_params({"version": "v3", "model": "llama3.2", "split": "new_cases (case number >= 150)",
+                                   "description": "same rules and prompts as v3, run on cases never used for tuning", "n_cases": len(sub)})
+                mlflow.log_metrics({
+                    "type_f1": s["type_f1"][2], "type_f1_baseline": s["type_base_f1"][2],
+                    "type_recall_fabricated": s["type_per"]["fabricated"][1],
+                    "type_recall_quote": s["type_per"]["quote"][1],
+                    "type_recall_misrep": s["type_per"]["misrep"][1],
+                    "sanction_acc": ratio(s["san"]), "sanction_acc_baseline": ratio(s["san_base"]),
+                    "ai_tool_acc": ratio(s["tool"]), "amount_exists_acc": ratio(s["has"]), "amount_same_acc": ratio(s["same"]),
+                })
+                mlflow.log_artifact(new_path)
+            print(f"logged extraction v3 on {len(sub)} new cases: type F1 {s['type_f1'][2]:.3f}")
 
 
 def prf(gold, pred):
@@ -134,8 +163,9 @@ def log_citations():
     wl = [r for r in rows if re.search(r"\bWL\b|Lexis|LEXIS", r["citation"])]
     rep = [r for r in rows if r not in wl]
     def cnt(rs, c): return sum(r["status"] == c for r in rs)
-    with mlflow.start_run(run_name="courtlistener_150_docs"):
-        mlflow.log_params({"documents": 150, "source": "CourtListener citation-lookup API"})
+    n_docs = len(list(csv.DictReader(open(D + "citation_summary.csv", encoding="utf-8-sig"))))
+    with mlflow.start_run(run_name="courtlistener_all_checked_docs"):
+        mlflow.log_params({"documents": n_docs, "source": "CourtListener citation-lookup API"})
         mlflow.log_metrics({
             "citations_total": len(rows), "citations_found": cnt(rows, "200"), "citations_not_found": cnt(rows, "404"), "citations_ambiguous": cnt(rows, "300"),
             "wl_lexis_total": len(wl), "wl_lexis_found": cnt(wl, "200"),
@@ -153,10 +183,45 @@ def log_citations():
     print("logged citation_verification runs")
 
 
+def log_supervised():
+    """Step 19: trained TF-IDF + logistic regression vs keyword rules, same test cases."""
+    import json
+    f = Path(EX + "supervised_results.json")
+    if not f.exists():
+        print("supervised_results.json not found, run 19_supervised_extraction_experiment.py first"); return
+    r = json.load(open(f))
+    mlflow.set_experiment("extraction")
+    for key, run_name, desc in (("rules", "keyword_rules_same_421_test_cases", "keyword rules, scored on the same test cases as the trained model"),
+                                ("model", "supervised_tfidf_logreg", "TF-IDF + one logistic regression per tag, trained on dev half only")):
+        m = r[key]
+        with mlflow.start_run(run_name=run_name):
+            params = {"version": key, "description": desc, "split": "test half (odd case numbers)", "n_cases": m["n"],
+                      "n_dev_train": r["n_dev"], "n_test": r["n_test"]}
+            if key == "model":
+                params.update({"model": "TfidfVectorizer + LogisticRegression(class_weight=balanced)",
+                               "type_C": r["type_best_dev_cv"]["C"], "type_threshold": r["type_best_dev_cv"]["threshold"],
+                               "sanction_C": r["sanction_best_dev_cv"]["C"], "tuning": "5-fold CV inside dev half only"})
+                mlflow.log_metrics({"dev_cv_type_f1": r["type_best_dev_cv"]["f1"], "dev_cv_sanction_acc": r["sanction_best_dev_cv"]["accuracy"]})
+            else:
+                params["model"] = "keyword rules"
+            mlflow.log_params(params)
+            ok, n = m["san"]; bok, _ = m["san_base"]
+            mlflow.log_metrics({"type_precision": m["type_f1"][0], "type_recall": m["type_f1"][1], "type_f1": m["type_f1"][2],
+                                "type_baseline_f1": m["type_base_f1"][2], "type_exact_set": m["type_exact"] / m["type_n"],
+                                "recall_fabricated": m["type_per"]["fabricated"][1], "recall_false_quotes": m["type_per"]["quote"][1],
+                                "recall_misrepresented": m["type_per"]["misrep"][1],
+                                "sanction_accuracy": ok / n, "sanction_baseline_accuracy": bok / n})
+        print(f"logged extraction {run_name}: type F1 {m['type_f1'][2]:.3f}, sanction {ok}/{n}")
+
+
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--tracking-uri", default="sqlite:///mlflow.db"); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument("--tracking-uri", default="sqlite:///mlflow.db")
+    ap.add_argument("--only-supervised", action="store_true", help="log just the step-19 runs (does not repeat the others)"); a = ap.parse_args()
     mlflow.set_tracking_uri(a.tracking_uri)
-    log_extraction(); log_labeler(); log_citations()
+    if a.only_supervised:
+        log_supervised()
+    else:
+        log_extraction(); log_labeler(); log_citations(); log_supervised()
     print("\nDone. View with:  mlflow ui --backend-store-uri", a.tracking_uri)
 
 

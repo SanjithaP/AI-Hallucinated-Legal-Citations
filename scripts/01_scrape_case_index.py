@@ -9,12 +9,11 @@ Output: data/index/case_index.csv
 Columns: case_name, doc_url, court, date, party_using_ai, ai_tool,
          nature, outcome, monetary_penalty
 
-NOTE: This is a first-draft scraper. I have not been able to test it
-against the live site (network restrictions on my end). Run it and if
-it comes back with 0 cases found, or an error, paste the output back
-and we'll fix the selectors together -- that's expected on a first pass
-for a site I haven't seen the raw HTML of.
+NOTE: By default 3 pages (50 cases per page) are scraped. Use --pages N to go deeper and --max-new K to stop after K new cases.
+Cases already in case_index.csv are kept in the same order and are never changed. New cases are added at the end,
+so the case number (row position) of every existing case stays the same.
 """
+import argparse
 import csv
 import re
 import sys
@@ -29,10 +28,8 @@ from utils import safe_get
 
 BASE_URL = "https://www.damiencharlotin.com/hallucinations/"
 
-# Start small for the prototype run. Once this works, bump this way up
-# (or set to None) to pull the full set -- there were 2000+ cases as of
-# when this was written, and that number keeps growing.
-MAX_PAGES = 3
+# The tracker has thousands of cases and keeps growing. This project used the first 3 pages (150 cases).
+MAX_PAGES = 3  # default; override with --pages
 DELAY_BETWEEN_PAGES = 2.0  # seconds, be polite
 
 
@@ -70,10 +67,8 @@ def parse_page(html: str, page_num: int) -> list[dict]:
         if doc_url.startswith("/"):
             doc_url = "https://www.damiencharlotin.com" + doc_url
 
-        # Grab the rest of the cell text, best-effort by position.
-        # If the table's column order differs from what we expect, these
-        # will still capture text, just possibly in the wrong field --
-        # flag this to me if the CSV output looks scrambled and I'll adjust.
+        # Take the other cells by position. If the site changes its column order,
+        # check data/index/case_index.csv for scrambled columns.
         cell_texts = [clean_ws(td.get_text(" ", strip=True)) for td in tds]
 
         row = {
@@ -92,13 +87,33 @@ def parse_page(html: str, page_num: int) -> list[dict]:
     return rows_out
 
 
-def main():
-    all_rows = []
-    page = 1
+def load_existing(path):
+    if not Path(path).exists():
+        return []
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        return list(csv.DictReader(f))
 
-    while True:
-        if MAX_PAGES is not None and page > MAX_PAGES:
-            print(f"Reached MAX_PAGES={MAX_PAGES}, stopping (increase this constant to pull more).")
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--pages", type=int, default=MAX_PAGES, help="how many pages of the tracker table to read")
+    ap.add_argument("--max-new", type=int, default=None, help="stop after this many NEW cases were added")
+    args = ap.parse_args()
+
+    out_path = "data/index/case_index.csv"
+    existing = load_existing(out_path)
+    known = {r["doc_url"] for r in existing if r.get("doc_url")}
+    # the same case can appear with a different link (court document vs tracker page), so also compare name and date
+    norm = lambda t: "".join(ch for ch in (t or "").lower() if ch.isalnum())
+    known_cases = {(norm(r["case_name"]), norm(r["date"])) for r in existing}
+    print(f"{len(existing)} cases already in {out_path}")
+
+    new_rows = []
+    page = 1
+    done = False
+    while not done:
+        if args.pages is not None and page > args.pages:
+            print(f"Reached --pages {args.pages}, stopping.")
             break
 
         url = BASE_URL if page == 1 else f"{BASE_URL}?page={page}"
@@ -113,9 +128,23 @@ def main():
             print(f"  No case rows parsed on page {page}. Stopping (might be the last page, or parsing needs a fix).")
             break
 
-        all_rows.extend(page_rows)
+        added = 0
+        for r in page_rows:
+            case_key = (norm(r["case_name"]), norm(r["date"]))
+            if r["doc_url"] in known or case_key in known_cases:
+                continue
+            known.add(r["doc_url"])
+            known_cases.add(case_key)
+            new_rows.append(r)
+            added += 1
+            if args.max_new is not None and len(new_rows) >= args.max_new:
+                print(f"Reached --max-new {args.max_new}, stopping.")
+                done = True
+                break
+        print(f"  page {page}: {len(page_rows)} rows, {added} new")
 
-        # Stop if there's no "Next" link (best-effort check)
+        if done:
+            break
         if "Next" not in resp.text and "next" not in resp.text.lower():
             print("  No 'Next' link detected, assuming this is the last page.")
             break
@@ -123,19 +152,19 @@ def main():
         page += 1
         time.sleep(DELAY_BETWEEN_PAGES)
 
-    print(f"\nTotal cases scraped: {len(all_rows)}")
-
+    print(f"\nNew cases: {len(new_rows)}. Total after adding: {len(existing) + len(new_rows)}")
+    all_rows = existing + new_rows
     if not all_rows:
-        print("Nothing scraped -- do not proceed to step 2 yet. Send me the console output above.")
+        print("Nothing scraped.")
         return
 
-    out_path = "data/index/case_index.csv"
+    # keep the same columns as before; existing rows are written back unchanged
+    fields = ["case_name", "doc_url", "court", "date", "party_using_ai", "ai_tool", "nature", "outcome", "monetary_penalty"]
     Path(out_path).parent.mkdir(parents=True, exist_ok=True)
     with open(out_path, "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=list(all_rows[0].keys()))
+        writer = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
         writer.writeheader()
         writer.writerows(all_rows)
-
     print(f"Saved to {out_path}")
 
 

@@ -20,3 +20,14 @@ scripts/data/raw_docs/
 
 # scratch
 scripts/_to_delete/
+scripts/data/text_cache.json
+scripts/data/duplicate_docs/
+scripts/data/before_dedup_backup/
+scripts/data/citations_backup*/
+
+# old experiment databases, run logs and the wrong tracker pages from my mistake (not needed)
+scripts/mlflow_*.db
+scripts/*.log
+scripts/data/case_pages_html/
+scripts/data/extracted/INVALID_*
+scripts/data/index/*_backup.csv

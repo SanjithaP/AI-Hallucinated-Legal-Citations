@@ -103,6 +103,9 @@ def main():
     print(f"  context found for {len(with_ctx)} ({len(with_ctx)/len(out):.0%})")
     print(f"  of those, {len(with_hint)} ({len(with_hint)/max(1,len(with_ctx)):.0%}) have 'fake/non-existent'-type wording nearby")
 
+    if SAMPLE_PATH.exists():
+        print(f"{SAMPLE_PATH} already exists, left unchanged (it was used for hand labeling).")
+        return
     random.seed(SEED)
     sample = random.sample(with_ctx, min(SAMPLE_SIZE, len(with_ctx)))
     with open(SAMPLE_PATH, "w", newline="", encoding="utf-8") as f:

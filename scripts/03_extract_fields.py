@@ -1,23 +1,20 @@
 """
-Step 3 (v3): extract structured fields from each opinion with a local LLM.
+Step 3 (v3): extract structured fields from each opinion.
+
+Hallucination type and sanction come from keyword rules (utils.py), which beat the LLM on the dev half.
+Two small Llama calls, each with its own keyword excerpt, find the AI tool and the money amount.
 
 Usage:
-    python3 03_extract_fields.py                          # llama3.2, all 150
-    python3 03_extract_fields.py --model llama3.1:8b      # compare a bigger model
-    python3 03_extract_fields.py --split dev              # only the dev half (fast tuning)
+    python3 03_extract_fields.py                          # llama3.2, all cases
+    python3 03_extract_fields.py --split dev              # only the dev half (even case numbers)
+    python3 03_extract_fields.py --split test             # only the test half (odd case numbers)
+    python3 03_extract_fields.py --min-case 150           # only cases added after the first 150 (new test set), resumable
 
 Output: data/extracted/extracted_fields_v3_<model>.csv
+        (with --min-case: data/extracted/extracted_fields_v3_new_<model>.csv, appended to if it already exists)
 
-What v3 changes (from the step-4 error analysis of v2):
-  * THREE focused calls per document instead of one big prompt:
-      A) ai_tool + monetary_penalty  (full keyword excerpt)
-      B) hallucination types         (excerpt built around fabrication wording)
-      C) sanction                    (excerpt built around the END of the opinion
-                                      plus sanction wording -- rulings are usually
-                                      at the end; v2's excerpt often missed them)
-  * The tracker lists SEVERAL hallucination types per case, so B asks three
-    true/false questions and the result is scored as multi-label.
-  * dev/test split (even/odd case number): tune on dev, report on test.
+dev/test split: even case number = dev, odd = test. Tune on dev, report on test.
+Cases numbered 150 and above were added later and were never used for tuning.
 """
 import argparse
 import csv
@@ -148,28 +145,6 @@ DOCUMENT TEXT:
 {text}
 """
 
-PROMPT_B = """You are reading a court document about AI-generated material that was submitted to a court.
-Based ONLY on the text below, which of these problems does the court say existed? Answer true or false for each:
-- fabricated: some cited cases or authorities DO NOT EXIST (are fictitious, fake, nonexistent, or could not be found)
-- false_quotes: quotations attributed to real cases or sources are NOT actually in them
-- misrepresented: real cases exist but DO NOT SAY what the filing claims they say
-More than one can be true. At least one should be true.
-Respond ONLY with JSON: {{"fabricated": true, "false_quotes": false, "misrepresented": false}}
-
-DOCUMENT TEXT:
-{text}
-"""
-
-PROMPT_C = """You are reading a court document about AI-generated material that was submitted to a court.
-Based ONLY on the text below, what did the court do to the party or lawyer who submitted it? Choose exactly ONE of:
-{options}
-If several were imposed, choose the most serious. Choose "No Sanction" only if the court clearly imposed nothing (for example it only noted the problem, or declined to sanction).
-Respond ONLY with JSON: {{"sanction": "..."}}
-
-DOCUMENT TEXT:
-{text}
-"""
-
 _CAT_TO_LABEL = {
     "NO_SANCTION": "No Sanction", "BAR_REFERRAL": "Bar Referral or Suspension",
     "MONETARY": "Monetary Sanction or Costs", "STRUCK_DISMISSED": "Brief Struck or Case Dismissed",
@@ -228,15 +203,26 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="llama3.2")
     ap.add_argument("--split", choices=["all", "dev", "test"], default="all")
+    ap.add_argument("--min-case", type=int, default=0, help="only cases with a number >= this (new cases); resumable")
+    ap.add_argument("--out", default=None, help="output file (default depends on the options)")
     args = ap.parse_args()
 
-    out_path = Path(f"data/extracted/extracted_fields_v3_{args.model.replace(':', '-')}.csv")
+    tag = "v3_new" if args.min_case else "v3"
+    default_out = f"data/extracted/extracted_fields_{tag}_{args.model.replace(':', '-')}.csv"
+    out_path = Path(args.out or default_out)
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    files = [p for p in sorted(RAW_DOCS_DIR.glob("*")) if in_split(int(p.name.split("_")[0]), args.split)]
-    print(f"Model {args.model}: {len(files)} documents ({args.split}) -> {out_path}")
-    options = "\n".join(f"- {x}" for x in SANCTION_LABELS)
-
+    files = [p for p in sorted(RAW_DOCS_DIR.glob("*"))
+             if in_split(int(p.name.split("_")[0]), args.split) and int(p.name.split("_")[0]) >= args.min_case]
     rows = []
+    if args.min_case and out_path.exists():
+        # resume: keep rows already done and skip those documents
+        with open(out_path, encoding="utf-8", newline="") as f:
+            rows = list(csv.DictReader(f))
+        done = {r["source_file"] for r in rows}
+        files = [p for p in files if p.name not in done]
+        print(f"Resuming: {len(done)} documents already in {out_path}")
+    print(f"Model {args.model}: {len(files)} documents to do ({args.split}, case number >= {args.min_case}) -> {out_path}")
+
     for path in tqdm(files, desc="Extracting"):
         text = extract_text(path)
         if not text.strip():
@@ -244,8 +230,8 @@ def main():
         t1 = first_json(ask(PROMPT_TOOL.format(text=excerpt(text, AI_KEYWORDS, 12000, window=1000, lead=1500)), args.model)) or {}
         t2 = first_json(ask(PROMPT_MONEY.format(text=excerpt(text, MONEY_KEYWORDS, 9000, window=600, lead=800, tail=3000)), args.model)) or {}
         a = {**t1, **t2} if (t1 and t2) else {}
-        b = {"rules": True}  # type now comes from keyword rules (beat the LLM on DEV); PROMPT_B no longer called
-        c = {} if True else first_json(ask(PROMPT_C.format(options=options, text=excerpt(text, SANCTION_KEYWORDS, 9000, window=600, lead=800, tail=4000)), args.model)) or {}
+        b = {"rules": True}  # type comes from keyword rules, not from the model
+        c = {}               # sanction comes from keyword rules, not from the model
 
         types = rule_hallucination_types(text)
         parse_fail = not a

@@ -13,6 +13,9 @@ import re
 import sys
 import time
 from pathlib import Path
+from urllib.parse import urljoin
+
+from bs4 import BeautifulSoup
 
 from tqdm import tqdm
 
@@ -28,6 +31,20 @@ def safe_filename(s: str) -> str:
     return re.sub(r"[^\w\-]", "_", s)[:80]
 
 
+def find_document_link(case_page_url: str):
+    """Newer index rows link to the tracker's own case page, not the court document.
+    The case page has an 'Open PDF' link to the real document, so open the page and return that link
+    (None if the page has no document link)."""
+    resp = safe_get(case_page_url)
+    if resp is None:
+        return None
+    soup = BeautifulSoup(resp.text, "lxml")
+    for a in soup.find_all("a", href=True):
+        if "/documents/" in a["href"]:
+            return urljoin(case_page_url, a["href"])
+    return None
+
+
 def main():
     OUT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -36,7 +53,10 @@ def main():
 
     print(f"Loaded {len(reader)} cases from index.")
 
-    downloaded, skipped, failed = 0, 0, 0
+    downloaded, skipped, failed, no_doc = 0, 0, 0, 0
+    dup_rows = set()   # cases listed twice in the index (see 18_remove_duplicate_cases.py) are not downloaded again
+    if Path("data/index/duplicate_cases.csv").exists():
+        dup_rows = {int(d["row"]) for d in csv.DictReader(open("data/index/duplicate_cases.csv", encoding="utf-8-sig"))}
 
     for i, row in enumerate(tqdm(reader, desc="Downloading")):
         doc_url = row.get("doc_url", "").strip()
@@ -45,8 +65,24 @@ def main():
             continue
 
         case_name = row.get("case_name", f"case_{i}")
+        if i in dup_rows:
+            skipped += 1
+            continue
+
+        stem = OUT_DIR / f"{i:04d}_{safe_filename(case_name)}"
+        if stem.with_suffix(".pdf").exists() or stem.with_suffix(".html").exists():
+            skipped += 1
+            continue
+
+        if "/hallucinations/" in doc_url:  # tracker case page -> find the real court document on it
+            doc_url = find_document_link(doc_url)
+            time.sleep(DELAY_BETWEEN_DOWNLOADS)
+            if not doc_url:
+                no_doc += 1
+                continue
+
         ext = ".pdf" if doc_url.lower().endswith(".pdf") else ".html"
-        out_path = OUT_DIR / f"{i:04d}_{safe_filename(case_name)}{ext}"
+        out_path = stem.with_suffix(ext)
 
         if out_path.exists():
             skipped += 1
@@ -61,7 +97,7 @@ def main():
         downloaded += 1
         time.sleep(DELAY_BETWEEN_DOWNLOADS)
 
-    print(f"\nDone. Downloaded: {downloaded}, skipped (already had / no link): {skipped}, failed: {failed}")
+    print(f"\nDone. Downloaded: {downloaded}, skipped (already had / no link): {skipped}, failed: {failed}, case page had no document link: {no_doc}")
     print(f"Files saved to {OUT_DIR}/")
 
 

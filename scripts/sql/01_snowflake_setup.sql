@@ -14,7 +14,8 @@ CREATE OR REPLACE TABLE CITATIONS (
     citation_type VARCHAR, matched_case_name VARCHAR);
 
 CREATE OR REPLACE TABLE FLAGS (
-    case_id INTEGER, citation VARCHAR, is_wl_lexis INTEGER, flag_llama INTEGER, flag_rule INTEGER, flag_both INTEGER);
+    case_id INTEGER, citation VARCHAR, is_wl_lexis INTEGER, flag_llama INTEGER, flag_rule INTEGER, flag_both INTEGER,
+    cases_citing INTEGER, flag_final INTEGER);
 
 CREATE OR REPLACE TABLE EXTRACTED (
     case_id INTEGER, pred_ai_tool VARCHAR, pred_monetary_penalty VARCHAR, pred_types VARCHAR, pred_sanction VARCHAR);
@@ -25,4 +26,4 @@ CREATE OR REPLACE TABLE EXTRACTED (
 -- Check afterwards:
 SELECT 'CASES' t, COUNT(*) n FROM CASES UNION ALL SELECT 'CITATIONS', COUNT(*) FROM CITATIONS
 UNION ALL SELECT 'FLAGS', COUNT(*) FROM FLAGS UNION ALL SELECT 'EXTRACTED', COUNT(*) FROM EXTRACTED;
--- expected: 150, 3587, 1346, 75
+-- expected: 852, 15271, 5280, 756

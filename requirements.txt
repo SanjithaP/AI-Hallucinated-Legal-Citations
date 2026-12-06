@@ -2,5 +2,9 @@ requests
 beautifulsoup4
 lxml
 pandas
+numpy
+scipy
+scikit-learn
 pypdf
 tqdm
+mlflow

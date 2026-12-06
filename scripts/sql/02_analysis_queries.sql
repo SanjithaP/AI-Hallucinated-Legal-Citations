@@ -58,7 +58,7 @@ ranked AS (
     FROM CASES c LEFT JOIN fl ON fl.case_id = c.case_id)
 SELECT * FROM ranked WHERE rnk <= 3 ORDER BY country, rnk;
 
--- Q5. Do the extracted fields agree with the tracker on whether a monetary penalty exists? (held-out half only)
+-- Q5. Do the extracted fields agree with the tracker on whether a monetary penalty exists? (all 756 extracted cases: 75 original test cases + 681 new)
 WITH both_pen AS (
     SELECT c.case_id,
            CASE WHEN COALESCE(TRIM(c.monetary_penalty), '') IN ('', '—', '0') THEN 0 ELSE 1 END AS tracker_has,

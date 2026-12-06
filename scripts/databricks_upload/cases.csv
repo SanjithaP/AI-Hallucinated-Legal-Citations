@@ -149,3 +149,705 @@ case_id,case_name,court,country,date,year,party_using_ai,ai_tool,nature,outcome,
 147,Guertin-Giroux c. Delrue,TAL Québec (Canada),Canada,6 August 2026,2026,Pro Se Litigant,Unidentified,Fabricated Legal Norm (1),,—
 148,Burgess v. Greater Cleveland Regional Transit Authority,N.D. Ohio (USA),USA,6 August 2026,2026,Lawyer,Implied,Fabricated Case Law (1),Warning,—
 149,Ms Wayan Buschman v Good To Great Schools Australia,Fair Work Commission (Australia),Australia,6 August 2026,2026,Pro Se Litigant,Unidentified,Misrepresented Case Law (1),Admonishment,—
+150,Kavanagh v Atlassian Pty Ltd (Confidentiality and Non-Publication Application),Federal Court of Australia (Australia),Australia,20 November 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1) Misrepresented Case Law (1),AI use prohibited,—
+151,Garner v. Mendelsohn,SC Pennsylvania (USA),USA,20 November 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2),Appeal dismissed for briefing deficiencies,—
+152,"Lingle v. Subaru of Wichita, Eddy's Volkswagen, and Brandon Steven",CA Kansas (USA),USA,20 November 2026,2026,Pro Se Litigant,Unidentified,"Fabricated Case Law (3), Legal Norm (1) Misrepresented Case Law (5)",Monetary Sanction,6680 USD
+153,Rodriguez v. Rodriguez,CA California (USA),USA,19 November 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+154,People v. Perrot,CA California (1d) (USA),USA,19 November 2026,2026,Pro Se Litigant,Implied,Misrepresented Case Law (3),Warning,—
+155,Beavers v. Pond,CA Florida (4d) (USA),USA,18 November 2026,2026,Lawyer,Unidentified,Misrepresented Case Law (1),Warning,—
+156,"Dr. Terrence Narinesingh v. Brickbox Federal, LLC",CA Florida (4d) (USA),USA,18 November 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Warning,—
+157,Steve Elie v. Carine Elie,CA Florida (2d) (USA),USA,18 November 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+158,"Ricketts v. Westwood Condominium Association, Inc.",2nd. Cir. CA (USA),USA,18 November 2026,2026,"Lawyer, Pro Se Litigant",Implied,Fabricated Case Law (1) Misrepresented Case Law (2),Grievance Panel Referral,—
+159,Sandra Dolo Manuel v. El Shrad Ltd.,Tel Aviv Regional Labor Court (Israel),Israel,18 November 2026,2026,Lawyer,Implied,Fabricated Case Law (2) Misrepresented Case Law (1),Monetary Sanction,1500 ILS
+160,Capers v. Liberty Fund,CA California (4d) (USA),USA,17 November 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (6),Arguments forfeited,—
+161,Piyush Mani Tiwari v. The State of Madhya Pradesh & Others,Madhya Pradesh High Court (India),India,17 November 2026,2026,Lawyer,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Warning,—
+162,Mitchell v. Saint Louis County,E.D. Missouri (USA),USA,17 November 2026,2026,Lawyer,Implied,Fabricated Case Law (2) Misrepresented Case Law (2),Warning,—
+163,"Phoenix Fashion, Inc. v. Yakoub N. Saadia, et al.",2d Cir. CA (USA),USA,17 November 2026,2026,Lawyer,Implied,Fabricated Case Law (3),Bar Referral,—
+164,"Barton v. The Owners, Strata Plan EPS4424",CRT British Columbia (Canada),Canada,16 November 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1),,—
+165,Forest c. Conseil de la justice administrative du Québec,Quebec SC (Canada),Canada,16 November 2026,2026,Pro Se Litigant,ChatGPT,Fabricated Doctrinal Work (1),,—
+166,Hornaday-Alberts v. Frechette,S.D. Indiana (USA),USA,16 November 2026,2026,Lawyer,Implied,—,Public reprimand,—
+167,In re John W. Knorr and Constance Knorr; Knorr v. Craig,W.D. Missouri (Bankruptcy) (USA),USA,13 November 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1),Warning,—
+168,Addo v. Newrez LLC d/b/a Shellpoint Mortgage Servicing,CA New Jersey (USA),USA,13 November 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Citation deficiencies provided an alternative basis for dismissal.,—
+169,Romanian lawyer exclusion under Rule 44D,European Court of Human Rights (ECtHR),ECtHR,13 November 2026,2026,Lawyer,Unidentified,Fabricated Case Law (2) Misrepresented Case Law (1),Two years suspension from representation,—
+170,Care and Protection of Veda,CA Massachusetts (USA),USA,12 November 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1),Warning,—
+171,"In re A.S., R.S.-1, and L.S.",SCA West Virginia (USA),USA,12 November 2026,2026,Lawyer,Implied,Fabricated Case Law (1) False Quotes Case Law (1),Bar Referral,—
+172,Branham v. Miami Valley Hospital/Premier Health Network,S.D. Ohio (USA),USA,12 November 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Order to Show Cause,—
+173,Gardner v. Coldwell Banker Legacy LLC et al.,D. New Mexico (USA),USA,10 November 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1),Monetary Sanction,1000 USD
+174,Messinger v. Samsung Electronics America Inc.,S.D. Florida (USA),USA,10 November 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Warning,—
+175,Sherman v. Butler,SC Pennsylvania (USA),USA,10 November 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1),,—
+176,Lisa Loop v. John Loop,CA Washington (1d) (USA),USA,9 November 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+177,"Pipkin v. Town of Colorado City, et al.",D. Arizona (USA),USA,9 November 2026,2026,Pro Se Litigant,Implied,Misrepresented Case Law (3),Warning,—
+178,Evans v. Collins,Federal Circuit (USA),USA,9 November 2026,2026,Lawyer,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Warning,—
+179,"Gill v. Everyday Dose, Inc.",D. Delaware (USA),USA,9 November 2026,2026,Lawyer,Unidentified,Fabricated Case Law (2) False Quotes Case Law (5),Monetary Sanction; Bar Referral,6000 USD
+180,"Borsody v. Frontier Heritage Communities, LLC",D. Kansas (USA),USA,9 November 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+181,"עטיה דויך נ' מתקני פסגות בע""מ",Tel Aviv Regional Labor Court (Israel),Israel,8 November 2026,2026,Lawyer,Implied,Fabricated Case Law (14) False Quotes Case Law (2),,—
+182,"Salgado v. Fred Palla Farms, Inc.",CA California (5d) (USA),USA,6 November 2026,2026,Lawyer,Implied,Fabricated Case Law (1),Monetary Sanction; Bar Referral,5000 USD
+183,State v. Pryor,CA Tennessee (USA),USA,5 November 2026,2026,Lawyer,Implied,Fabricated Case Law (2),Warning,—
+184,In re the Marriage of Murad,CA California (4d) (USA),USA,5 November 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+185,Stevenson v. Schultz (consolidated with Schultz v. Stevenson),CA California (3d) (USA),USA,4 November 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2) Misrepresented Case Law (1),Admonishment,—
+186,Liu v. Rubio,D. D.C. (USA),USA,4 November 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+187,"Donovan Lamonte Haley v. Kim Rutledge, et al.",C.D. California (USA),USA,4 November 2026,2026,Pro Se Litigant,Google AI,"Misrepresented Case Law (1), Legal Norm (1)",Warning,—
+188,United States v. Khalwinder Singh Bhengura,N.D. Texas (USA),USA,4 November 2026,2026,Lawyer,ChatGPT,Misrepresented Case Law (2),Warning,—
+189,Vokshi v Canada (Citizenship and Immigration),Federal Court of Canada (Canada),Canada,3 November 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+190,McCann-Cross v. Coras Wellness and Behavioral Health,D. Delaware (USA),USA,3 November 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (3),,—
+191,Sturghiss v. Staggers,S.D. Indiana (USA),USA,2 November 2026,2026,Lawyer,Implied,False Quotes Case Law (1) Misrepresented Case Law (3),Order to Show Cause,—
+192,"Taieb v. Universal Music Publishing, Inc.",D. Nevada (USA),USA,2 November 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (2),Warning,—
+193,Safe Homes Saint Paul v. City of St. Paul,CA Minnesota (USA),USA,2 November 2026,2026,Lawyer,Unidentified,False Quotes Case Law (1) Misrepresented Case Law (1),,—
+194,Mapp v Vasyukevich,SC New York (USA),USA,2 November 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (3),,—
+195,"Larkin v. Menard, Inc., et al.",CA Minnesota (USA),USA,2 November 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+196,Nejadi c. Tribunal administratif du logement,Quebec SC (Canada),Canada,30 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Monetary Sanction,1000 CAD
+197,Quanta Logistics Pvt. Ltd. v. Commissioner of Customs (Import-I) & Anr.,Bombay High Court (India),India,30 October 2026,2026,Judge,Implied,Fabricated Case Law (1),Customs order quashed,—
+198,"Developed by Design, LLC v. James M. Travis et al.",CA Tennessee (USA),USA,29 October 2026,2026,Lawyer,Implied,Fabricated Case Law (1) False Quotes Case Law (1),,—
+199,"In the Estate of John Raburn Ford, Deceased",CA Texas (USA),USA,29 October 2026,2026,Lawyer,Implied,—,,—
+200,Nabors v. Nabors,CA Indiana (USA),USA,29 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Admonishment,—
+201,The King v Director of Public Prosecutions,High Court of Justice (UK),UK,29 October 2026,2026,Lawyer,Implied,Fabricated Case Law (1),,—
+202,Clifford v. Neidle et al.,D. Wyoming (USA),USA,28 October 2026,2026,Pro Se Litigant,Implied,"Fabricated Case Law (5) Misrepresented Case Law (1), Legal Norm (1)",Brief Struck; Warning,—
+203,Contreras Ramirez v. Blanche,10th Cir. CA (USA),USA,28 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Warning,—
+204,"Farhat v. Cutera, Inc.",N.D. California (USA),USA,28 October 2026,2026,Lawyer,Legora,—,Admonishment,—
+205,"PC-59 Doe v Jewish Bd. of Family & Children's Servs., Inc.",SC New York (USA),USA,28 October 2026,2026,Lawyer,Unidentified,"False Quotes Case Law (1) Misrepresented Case Law (1), Exhibits or Submissions (1), Legal Norm (1)",Monetary Sanction,250 USD
+206,2028604 Ontario Ltd. v. His Majesty the King,Tax Court of Canada (Canada),Canada,28 October 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1) Misrepresented Case Law (1),Warning,—
+207,Timothy Lashbrook v Estate of Ila Grasak,CA Michigan (USA),USA,28 October 2026,2026,Lawyer,Implied,Misrepresented Case Law (3),Order to Show Cause,—
+208,Abuzaid v Almayouf,CA New York (1d) (USA),USA,27 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+209,Rivers v. Town of Hudson et al.,D. Colorado (USA),USA,27 October 2026,2026,Pro Se Litigant,Implied,False Quotes Case Law (1),Order to Explain,—
+210,"Matiella v. Murdock Street, LLC",D. D.C. (USA),USA,27 October 2026,2026,Lawyer,Implied,False Quotes Case Law (1),,—
+211,"Quzack-White et al. v. Avanath Largo Center, LLC",D. Maryland (USA),USA,27 October 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1),Brief Struck; Order to Show Cause,—
+212,A2502223,BC WCAT (Canada),Canada,27 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (6),,—
+213,"Orlando Chechitelli v. Etiwanda School District, et al.",C.D. California (USA),USA,26 October 2026,2026,Lawyer,Implied,"Fabricated Doctrinal Work (1), Legal Norm (1)",Bar Referral,—
+214,McCray v. Lee,CA Illinois (2d) (USA),USA,26 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2) Misrepresented Case Law (1),,—
+215,Fridenstine v. Midkiff,W.D. Virginia (USA),USA,26 October 2026,2026,Lawyer,Implied,False Quotes Case Law (1),Warning,—
+216,"American Leadership Academy, et al. v. Kristina Sherburne, et al.",CA Arizona (1d) (USA),USA,23 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Adverse Costs Order,1 USD ⓘ
+217,Boyd v. Beachwood City School District Board of Education,N.D. Ohio (USA),USA,23 October 2026,2026,Pro Se Litigant,Unidentified,"Fabricated Case Law (2), Legal Norm (1) False Quotes Case Law (1)",Warning,—
+218,"Paananen v. Peckham, Inc.",W.D. Michigan (USA),USA,23 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+219,Lewis v. Cameron-Nichols,CA Arizona (USA),USA,23 October 2026,2026,Pro Se Litigant,Implied,—,Adverse Costs Order,1 USD ⓘ
+220,South African Post Office SOC Ltd (In Business Rescue) and Others v Commissioner Menzi Fakude N.O. and Others,Labour Court of South Africa (South Africa),South Africa,23 October 2026,2026,"Lawyer, Judge",Implied,Fabricated Case Law (1),Arbitration stayed; arbitrator's ruling held prima facie unlawful and materially irregular,—
+221,United States of America et al. v. Los Angeles Film School LLC et al.,C.D. California (USA),USA,23 October 2026,2026,Lawyer,ChatGPT,Fabricated Case Law (1) Misrepresented Case Law (1),Monetary Sanction; CLE; Bar Referral,5000 USD
+222,Johnny Tyson II v. Warren Inn Haltom City Ltd. d/b/a Acacia Apartments,CA Texas (2d) (USA),USA,22 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (5),,—
+223,Ocean Wave Drywall Ltd. v. Johal,BC CRT (Canada),Canada,22 October 2026,2026,Pro Se Litigant,Implied,Misrepresented Case Law (1),,—
+224,Kapur v. Area 01,BC PAAB (Canada),Canada,22 October 2026,2026,Pro Se Litigant,Implied,Outdated Advice Repealed Law (2),,—
+225,Appeal of Texas Global Distribution LLC,Armed Services Board of Contract Appeals (USA),USA,22 October 2026,2026,—,Implied,"Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (1), Exhibits or Submissions (1)",,—
+226,"U.S. Department of Health and Human Services and National Treasury Employees Union, 74 FLRA No. 87",Federal Labor Relations Authority (USA),USA,21 October 2026,2026,Lawyer,Implied,Fabricated Case Law (2) Misrepresented Case Law (4),Warning,—
+227,"Moore v. Jackson Walker LLP, et al.",S.D. Texas (USA),USA,21 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (2),Monetary Sanction; Adverse Costs Order,7500 USD
+228,"Weyland v. Second Judicial District Court, et al.",D. Nevada (USA),USA,20 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2),Warning,—
+229,Chilingarian v. Blanche,10th Cir. CA (USA),USA,20 October 2026,2026,Lawyer,Implied,Fabricated Case Law (2) False Quotes Case Law (1),,—
+230,Commonwealth v. Butler,SC Pennsylvania (USA),USA,19 October 2026,2026,Lawyer,Implied,Fabricated Case Law (1) False Quotes Case Law (6) Misrepresented Case Law (3),Warning,—
+231,"Lubarsky v. FCA US, LLC",C.D. California (USA),USA,19 October 2026,2026,Lawyer,Implied,Misrepresented Case Law (1),Order to Show Cause,—
+232,"Hadarou Sare v. Central Collection Unit, et al.",AC Maryland (USA),USA,16 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1),Warning,—
+233,Waushara County v. Beatrice Bruning,CA Wisconsin (USA),USA,15 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Warning,—
+234,Rivera v. 292 Madison NY LLC,SC New York (USA),USA,15 October 2026,2026,Lawyer,Implied,Fabricated Case Law (1) False Quotes Case Law (1),Order to Show Cause,—
+235,Lunday v. Lunday,SC North Dakota (USA),USA,15 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2),Double Costs,—
+236,Veterans Review and Appeal Board Decision No. 100006353091,CA VRAB (Canada),Canada,15 October 2026,2026,Expert,Implied,Fabricated Exhibits or Submissions (2) Misrepresented Legal Norm (1),,—
+237,PR Hotels (Kelowna) Ltd. v. Area 19,PAAB BC (Canada),Canada,15 October 2026,2026,Lawyer,Unidentified,"Fabricated Doctrinal Work (1), Exhibits or Submissions (3)",Adverse Costs Order,8000 CAD
+238,Sabatini v. Pennsylvania Public Utility Commission,C. Pennsylvania (USA),USA,14 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (3) Misrepresented Case Law (1),Warning,—
+239,Davis v. Tressler and York,CA Indiana (USA),USA,14 October 2026,2026,Pro Se Litigant,Implied,"Fabricated Case Law (7) Misrepresented Case Law (5), Legal Norm (1)",Adverse Costs Order,1 ⓘ
+240,King v. AT&T Corp. et al.,W.D. Washington (USA),USA,13 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (3),Certification requirement in communication with opposing counsel,—
+241,"Deen v. VMK, Inc.",CA California (6d) (USA),USA,13 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+242,Thornton v. Amazon.com Services LLC,E.D. California (USA),USA,13 October 2026,2026,Pro Se Litigant,Implied,Misrepresented Case Law (4),Warning,—
+243,Cox v. Mitchell,5th Cir. CA (USA),USA,9 October 2026,2026,Pro Se Litigant,Unidentified,—,,—
+244,"Glenn v. Absolute Resolutions Investments, LLC, et al.",M.D. Florida (USA),USA,9 October 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1) False Quotes Case Law (1),,—
+245,Thorogood v. Merit Systems Protection Board,Fed. Cir. (USA),USA,8 October 2026,2026,Pro Se Litigant,Unidentified,"Fabricated Case Law (1), Doctrinal Work (1)",Warning,—
+246,"In the Matter of Gary Brown, Jr.",AC Maryland (USA),USA,8 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Warning,—
+247,Avargil et al. v. Yaakov et al.,MC Nof HaGalil-Nazareth (Israel),Israel,8 October 2026,2026,Expert,Unidentified,"Fabricated Case Law (1), Doctrinal Work (1) Misrepresented Case Law (1), Legal Norm (2)",Report Struck; Adverse Costs Order,2500 ILS
+248,"U.S. Bank Trust National Association, as Trustee of the Chalet Series IV Trust v. Rosy Esprecion Thomas",Hawaii ICA (USA),USA,8 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (3),"Violations of HRCP Rule 11(b)(2), but no sanctions",—
+249,Washington v. Justice,CA Florida (2d) (USA),USA,7 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Appeal dismissed; future related pro se filings were restricted unless signed by Florida Bar counsel.,—
+250,Tapscott v. Fariss,CA Iowa (USA),USA,7 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Appeal dismissed,—
+251,Illinois Department of Healthcare and Family Services ex rel. Shaina Matos v. Daniel Badea,CA Illinois (1d) (USA),USA,7 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+252,"Kid International, LLC v. City National Bank of Florida",CA Florida (4d) (USA),USA,7 October 2026,2026,Lawyer,Unidentified,Fabricated Case Law (2) False Quotes Case Law (1) Misrepresented Case Law (3),Adverse Costs Order,—
+253,In re Alexis Lorene Landrum,CA Texas (5d) (USA),USA,7 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2),,—
+254,Duckett v. Board of Regents of the University of Wisconsin System,W.D. Wisconsin (USA),USA,7 October 2026,2026,Lawyer,Unidentified,Fabricated Case Law (2),Admonishment,—
+255,Butler v. The Travelers Indemnity Company,SC Connecticut (USA),USA,7 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (5) False Quotes Case Law (3) Misrepresented Case Law (14),Filings struck,—
+256,"Slim v. Cox Communications, Inc.",D. Kansas (USA),USA,6 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2),Warning,—
+257,Smith v. Yavapai-Prescott Indian Tribe Local Board,CA Arizona (USA),USA,6 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Admonishment,—
+258,Cooper v. John Doe County Court Clerk et al.,S.D. New York (USA),USA,5 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1) Outdated Advice Overturned Case Law (1),Warning,—
+259,Grobler v. Kentucky Housing Corporation,CA Kentucky (USA),USA,2 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (3) Misrepresented Case Law (1),,—
+260,Shannon v. Shannon,SC Nebraska (USA),USA,2 October 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1) False Quotes Case Law (1),Brief struck,—
+261,Mercante v. Tarzia,E.D. New York (USA),USA,2 October 2026,2026,Lawyer,Westlaw AI,Fabricated Case Law (3) False Quotes Case Law (2) Misrepresented Case Law (1),,—
+262,"MeetingTV, Inc. v. KOI Security Inc. et al.",S.D. California (USA),USA,2 October 2026,2026,Lawyer,Implied,False Quotes Case Law (1),,—
+263,"P. M. M. c/ G. A., F. M. d. S.H. s/ cobro ordinario de sumas de dinero",CA Morón (Argentina),Argentina,1 October 2026,2026,Lawyer,Implied,Fabricated Case Law (2) Misrepresented Case Law (1),Appeal dismissed; Bar Referral,—
+264,Simpson v. Porter,SC Arkansas (USA),USA,1 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Order to show cause,—
+265,Sanchez v. Synchrony Bank N.A.,S.D. California (USA),USA,1 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Warning,—
+266,FJ v Secretary of State for the Home Department,First-tier Tribunal (Immigration and Asylum Chamber) (UK),UK,1 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2),,—
+267,Droit de la famille — 261553,CA Québec (Canada),Canada,1 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2) Misrepresented Case Law (1),Adverse Costs Order,1 CAD ⓘ
+268,Terrence Jamal Fitch v. Educators Credit Union and Landmark Credit Union,CA Wisconsin (USA),USA,30 September 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+269,"Sexton v. Department of Homeless Services, et al.",S.D. New York (USA),USA,30 September 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Warning,—
+270,Miller v. Colorado Department of Revenue,D. Colorado (USA),USA,30 September 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (4),Order to Show Cause,—
+271,United States v. Charles Randall Sorensen,D. Minnesota (USA),USA,30 September 2026,2026,Pro Se Litigant,Implied,"Fabricated Case Law (1) False Quotes Case Law (13), Doctrinal Work (1), Exhibits or Submissions (1), Legal Norm (4) Misrepresented Case Law (1)",Warning,—
+272,Ambrose v. Parlato,D. Connecticut (USA),USA,30 September 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1),Warning,—
+273,Ambrose v. Swithin,D. Connecticut (USA),USA,30 September 2026,2026,Pro Se Litigant,Implied,False Quotes Case Law (1),Warning,—
+274,Nantongo v. Nationwide Mortgage Bankers Inc.,E.D. New York (USA),USA,30 September 2026,2026,Lawyer,Implied,Misrepresented Case Law (2),Sanctions motion denied,—
+275,"Jackson v. Wells Fargo Bank, N.A.",E.D. Michigan (USA),USA,30 September 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+276,"Zheng Liu v. Lynk Global, Inc.",Delaware CC (USA),USA,30 September 2026,2026,Pro Se Litigant,Unidentified,"False Quotes Case Law (2) Misrepresented Case Law (1), Legal Norm (1)",Future filings subject to GenAI certification,—
+277,VII SA/Wa 420/26,WSA w Warszawie (Poland),Poland,30 September 2026,2026,Lawyer,Implied,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (4),,—
+278,"Curran v. Mom's Organic Market, Inc. et al.",D. Maryland (USA),USA,29 September 2026,2026,Lawyer,Implied,False Quotes Case Law (2),,—
+279,Tijerino v. Spotify USA Inc.,S.D. New York (USA),USA,29 September 2026,2026,Pro Se Litigant,Lex,Fabricated Case Law (4),,—
+280,Rhyu v. Frost,CA Illinois (USA),USA,29 September 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2),,—
+281,"Garcia v. City of Monte Vista, Colorado et al.",D. Colorado (USA),USA,29 September 2026,2026,Lawyer,Unidentified,False Quotes Case Law (1),Disclosure requirement,—
+282,Ahmed v. Minister of Citizenship and Immigration,Federal Court (Canada),Canada,28 September 2026,2026,Lawyer,Implied,Fabricated Case Law (5) Misrepresented Case Law (3),,—
+283,Williams v. Federal Aviation Administration et al.,D. Connecticut (USA),USA,28 September 2026,2026,Pro Se Litigant,Implied,"False Quotes Case Law (2), Exhibits or Submissions (1), Legal Norm (1) Misrepresented Case Law (2)",Order to Show Cause,—
+284,"Anderson v. Wal-Mart Associates, Inc.",S.D. Indiana (USA),USA,28 September 2026,2026,Pro Se Litigant,,Fabricated Case Law (1),Warning,—
+285,"The Louisiana Community Development Capital Fund, Inc. et al. v. Choice Hotels International, Inc.",M.D. Louisiana (USA),USA,28 September 2026,2026,Lawyer,Implied,Fabricated Case Law (1),,—
+286,"Verduzco v. Con Agra Foods Packaged Foods, LLC",E.D. California (USA),USA,28 September 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Reply Struck,—
+287,Williams v. Dimaanno et al.,E.D. California (USA),USA,28 September 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2),Warning,—
+289,Coyne v. Smurl,Lackawanna CCCP (USA),USA,25 September 2026,2026,Pro Se Litigant,Implied,False Quotes Case Law (3) Misrepresented Case Law (1),,—
+291,Cervantes v. Bianco,SC California (USA),USA,24 September 2026,2026,Lawyer,Unidentified,Misrepresented Case Law (1),Bar Referral,—
+292,Bourrage v. Sollie,5th Cir. CA (USA),USA,24 September 2026,2026,Pro Se Litigant,Implied,"Fabricated Case Law (2) False Quotes Case Law (1) Misrepresented Case Law (1), Exhibits or Submissions (1)",Warning,—
+293,Robinson v. Dikeland Sewer District,W.D. Missouri (USA),USA,24 September 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (2),,—
+294,Chirece C. v. Commissioner of Social Security,E.D. Michigan (USA),USA,24 September 2026,2026,Lawyer,Unidentified,Fabricated Case Law (2) False Quotes Case Law (2) Misrepresented Case Law (2),Monetary Fine,500 USD
+295,Turner v. Casey's Retail Company et al.,N.D. Illinois (USA),USA,24 September 2026,2026,Lawyer,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),,—
+296,Ex parte Bradley Thomas,CA Texas (USA),USA,24 September 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (3) False Quotes Case Law (1) Misrepresented Doctrinal Work (2),Appeal affirmed; all complaints forfeited for inadequate briefing,—
+297,Adams v. Board of Trustees of the University of Illinois at Chicago et al.,N.D. Illinois (USA),USA,24 September 2026,2026,Lawyer,Implied,False Quotes Case Law (2) Misrepresented Case Law (2),Order to Explain,—
+300,Mulqueen v. Coddington,N.D. New York (USA),USA,23 September 2026,2026,Pro Se Litigant,Implied,False Quotes Case Law (1),,—
+301,"Williams v. Wogan Group, LLC d/b/a Chapel Ridge Apartments of Forrest City",CA Arkansas (1d) (USA),USA,23 September 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),"Appeal dismissed for briefing deficiencies, including reliance on fictitious cases.",—
+302,R. M. v. Mohr,CA Oregon (USA),USA,23 September 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1),Monetary Sanction,250 USD
+303,Shannon Mosher v. Royal Canadian Mounted Police,Canadian HRT (Canada),Canada,23 September 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+310,"Zhejiang Dingli Machinery Co., Ltd. v. United States",Court of International Trade (USA),USA,22 September 2026,2026,Lawyer,Implied,Fabricated other (2),Order to show cause,—
+311,The King (on the application of Sergio Graft) v Willesden County Court,Administrative Court (UK),UK,22 September 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+313,Dirir c. Conseil des écoles publiques de l’est de l’Ontario,HRT Ontario (Canada),Canada,21 September 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1),Warning,—
+314,NK (Namibia) v Secretary of State for the Home Department,Upper Tribunal (Immigration and Asylum Chamber) (Namibia; UK),Namibia; UK,21 September 2026,2026,Lawyer,ChatGPT,"Fabricated Case Law (1) False Quotes Exhibits or Submissions (1) Misrepresented Case Law (1), Exhibits or Submissions (1)",,—
+315,Aliama Edema James v ZOA Uganda,Industrial Court of Uganda at Gulu (Uganda),Uganda,21 September 2026,2026,Lawyer,Implied,Fabricated Case Law (4),Warning; Costs Denied,—
+325,In re Violet G.,CA California (2d) (USA),USA,16 September 2026,2026,Lawyer,Implied,Misrepresented Case Law (1),Warning,—
+326,II SAB/Po 175/26,WSA w Poznaniu (Poland),Poland,16 September 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (5),,—
+332,Credit One Finance Limited v Cheung Yiu Cho and another,District Court (China),China,15 September 2026,2026,Pro Se Litigant,Unidentified,"Fabricated Case Law (3) False Quotes Case Law (3) Misrepresented Case Law (2), Doctrinal Work (1), Legal Norm (1)",,—
+333,B.V. v. Ramanah,HRT Ontario (Canada),Canada,15 September 2026,2026,Pro Se Litigant,Implied,"Fabricated Case Law (1), Exhibits or Submissions (1) Misrepresented Case Law (1)",Written Submissions Ignored,—
+334,"Hornaday-Alberts v. Frechette, et al.",S.D. Indiana (USA),USA,15 September 2026,2026,Lawyer,Implied,Fabricated Exhibits or Submissions (1) False Quotes Case Law (1) Misrepresented Case Law (2),Order to Show Cause,—
+340,A2502403 (Re),BC WCAT (Canada),Canada,14 September 2026,2026,Pro Se Litigant,Implied,—,,—
+342,"Bohn v Construction Workers Union, CLAC Local 63",Alberta LRB (Canada),Canada,11 September 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+345,JLM v. Children’s Aid Society of the City of Guelph and the County of Wellington,Child and Family Services Review Board (Canada),Canada,10 September 2026,2026,Pro Se Litigant,Implied,Misrepresented Exhibits or Submissions (1),,—
+347,State v. Sandoval / In re Stephen D. Aarons,SC New Mexico (USA),USA,9 September 2026,2026,Lawyer,ChatGPT,Fabricated Exhibits or Submissions (3) Misrepresented Case Law (2),Direct contempt; Bar Referral; Disqualified and Barred from Appearing; Brief Struck; Monetary Sanction,5000 USD
+353,XX v Scott Venturo Rudakoff LLP (2026 ABKB 626),KB Alberta (Canada),Canada,9 September 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (3),Fictitious citations undermined the reliability of Kostic’s affidavit evidence,—
+362,David / Oscar,TC Hainaut (Belgium),Belgium,8 September 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1),Monetary Sanction,3000 EUR
+364,HT v Secretary of State for the Home Department,Upper Tribunal (Immigration and Asylum Chamber) (UK),UK,4 September 2026,2026,Lawyer,Implied,Misrepresented Case Law (2),,—
+365,Habbi Barry v Secretary of State for the Home Department,Upper Tribunal (IAC) (UK),UK,4 September 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+370,I SA/Go 210/26,WSA w Gorzowie Wielkopolskim (Poland),Poland,3 September 2026,2026,Lawyer,Implied,False Quotes Case Law (2) Misrepresented Case Law (1),Admonishment,—
+371,Habbi Barry v Secretary of State for the Home Department,Upper Tribunal (Immigration and Asylum Chamber) (UK),UK,3 September 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+372,Registered Trustees of the Assemblies of God Gospel Church International (AGGCI) v Registrar of Societies & Others,High Court of Tanzania (Tanzania),Tanzania,3 September 2026,2026,Lawyer,Implied,Fabricated Case Law (2),Counsel suspended from practice for six months and ordered to publish a written apology,—
+373,Saleem Labeeb Sulaiman Al Omari v. Softtek Integration Inc.,Canada IRB (Canada),Canada,3 September 2026,2026,Pro Se Litigant,Unidentified,Misrepresented Doctrinal Work (1),Warning,—
+377,Owings v. Campbell,SC British Columbia (Canada),Canada,2 September 2026,2026,Pro Se Litigant,Unidentified,Misrepresented Case Law (1),,—
+384,Heung Long Sang v Wong Mei Yuen,District Court (Hong Kong),Hong Kong,31 August 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (4),Applications dismissed,—
+385,I OSK 590/26,NSA (Poland),Poland,31 August 2026,2026,Lawyer,Implied,Fabricated Case Law (2) Misrepresented Case Law (5),Authorities disregarded,—
+391,Expediente 25-000101-1129-AG / Resolución N.º 00874-2026,Tribunal Agrario San José (Costa Rica),Costa Rica,28 August 2026,2026,Lawyer,Implied,Misrepresented Case Law (3),,—
+399,I OSK 935/26,NSA (Poland),Poland,27 August 2026,2026,Lawyer,Implied,"Fabricated Legal Norm (1) Misrepresented Doctrinal Work (1), Legal Norm (3)",Admonishment,—
+411,"American Backflow & Fire Prevention, Inc.",NLRB (USA),USA,25 August 2026,2026,Lawyer,Implied,"Fabricated Case Law (1), Exhibits or Submissions (1) Misrepresented Case Law (1)",Professional Referral,—
+415,In the Matter of an Investigation into Implementing Changes to the Renewable Energy Objectives and the Newly Created Carbon-Free Standard Under Minn. Stat. § 216B.1691,CA Minnesota (USA),USA,24 August 2026,2026,Lawyer,,Fabricated Case Law (1) Misrepresented Case Law (1),No sanction imposed,—
+416,"Orozco de Figuera, Sol María c/ Pulpería Quilapán S.R.L. s/ Despido","Cámara Nacional de Apelaciones del Trabajo, Sala II (Argentina)",Argentina,24 August 2026,2026,Lawyer,Implied,Fabricated Case Law (2),Bar Referral,—
+421,"Nationwide Insurance Company of Florida, et al. v. Oxford Hyperbaric Oxygen Therapy Center LLC, et al.",E.D. Michigan (USA),USA,21 August 2026,2026,Lawyer,Unidentified,Misrepresented Case Law (2),Warning,—
+422,Hoxha & Others (Tanveer Ahmed; fraudulent applications; procedure),Upper Tribunal (IAC) (UK),UK,21 August 2026,2026,Pro Se Litigant,Implied,—,,—
+436,A2601612 (Re),BC WCAT (Canada),Canada,19 August 2026,2026,Pro Se Litigant,Implied,Fabricated Exhibits or Submissions (1) False Quotes Exhibits or Submissions (1) Misrepresented Legal Norm (1),Warning,—
+442,"Imperial Reliance, LLC v. HZ Properties & Marketing, LLC",N.D. Texas (USA),USA,18 August 2026,2026,Lawyer,Westlaw generative AI / premium Westlaw subscription,Fabricated Case Law (2) False Quotes Case Law (4),,—
+452,A2501117,BC WCAT (Canada),Canada,13 August 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),,—
+467,Suva v. Suva,CA California (4d) (USA),USA,11 August 2026,2026,Lawyer,Implied,Misrepresented Case Law (2),Warning,—
+468,Vehicle-repair Case,Daejeon D. (South Korea),South Korea,11 August 2026,2026,—,,—,,—
+469,"Intelligence Consulting Enterprise Solutions, Inc.",GAO (USA),USA,11 August 2026,2026,Lawyer,Unidentified,False Quotes Legal Norm (1),,—
+486,A2501881 (Re),BC WCAT (Canada),Canada,6 August 2026,2026,Pro Se Litigant,Implied,Fabricated Legal Norm (2) False Quotes Doctrinal Work (2),Warning,—
+487,"Mary-Rose F. Calenzo v. Waste Management, Inc.",N.D. New York (USA),USA,5 August 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (4),Warning,—
+488,San Antonio Independent School District v. Laura Becerra (as Next Friend of J.C.),CA Texas (USA),USA,5 August 2026,2026,Lawyer,Implied,Fabricated Case Law (3) Misrepresented Case Law (1),Admonishment,—
+489,"Ulish Kerry Terrace Booker, III v. U.S. Bank National Association",D. Connecticut (USA),USA,5 August 2026,2026,Pro Se Litigant,Gemini Pro; Perplexity; Cetient Legal AI; ChatGPT,Fabricated Case Law (4) False Quotes Legal Norm (2) Misrepresented Case Law (2),Admonishment and warning,—
+490,Jennifer Lynn Cain v. Hyatt Corporation,W.D. Texas (USA),USA,5 August 2026,2026,Lawyer,Implied,Fabricated Case Law (1),Order to Show Cause,—
+491,Abudahou v Metro Finance Pty Ltd,Federal Court (Australia),Australia,5 August 2026,2026,Pro Se Litigant,Implied,"Fabricated Case Law (1), Exhibits or Submissions (1), Legal Norm (2) Misrepresented Case Law (1)",,—
+492,"Southland Homes & Real Estate and Investment, LLC v. Lam",SC California (USA),USA,5 August 2026,2026,Lawyer,ChatGPT and Google Gemini,Fabricated Case Law (3) Misrepresented Case Law (1),Monetary Sanctions; Bar Referral,4000 USD
+493,Reid v Ramprasad,Ontario Landlord and Tenant Board (Canada),Canada,5 August 2026,2026,Lawyer,Implied,Fabricated Case Law (3),Warning,—
+494,"U.S. Bank National Association, Trustee for the Registered Holders of DBUBS 2011-LC3 Commercial Mortgage Pass-Through Certificates v. GGP-Providence Place LLC",SC Rhode Island (USA),USA,5 August 2026,2026,Pro Se Litigant,Implied,—,Monetary Sanction; Filing Prohibition,—
+495,Barteca Holdings v. Tacobarn,D. Connecticut (USA),USA,4 August 2026,2026,Lawyer,Open Law; Claude; ChatGPT,False Quotes Case Law (4) Misrepresented Case Law (4),Monetary Sanction; Bar Referral,3500 USD
+496,"Sorrentino v. Fay Servicing, LLC, et al.",D. Connecticut (USA),USA,4 August 2026,2026,Pro Se Litigant,Implied,—,,—
+497,Whitehead v. Moore,CA Missouri (USA),USA,4 August 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2) Misrepresented Case Law (1),Appeal Dismissed (partly based on AI misuse),—
+498,Cristancho et al. v. SWBC Mortgage Corporation et al.,S.D. Texas (USA),USA,4 August 2026,2026,Lawyer,Implied,Fabricated Case Law (2),Admonishment,—
+499,"Kleyman Law Group, P.C. v. Kaloidis",SC New York (USA),USA,4 August 2026,2026,Lawyer,Claude and other generative AI platforms,Fabricated Case Law (2) False Quotes Case Law (1) Misrepresented Case Law (1),Monetary Sanction; Bar Referral,46511 USD
+500,"Ali Jabbari v. Parviz Omidvar, et al.",C.D. California (USA),USA,3 August 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Order to Show Cause,—
+501,"Bisher v. Civic, et al.",SC Pennsylvania (USA),USA,3 August 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (3),Admonishment,—
+502,Moore v. Aldridge Pite LLP,W.D. Texas (USA),USA,3 August 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (1),Warning,—
+503,"Perry v. Social Security Administration, Commissioner",N.D. Alabama (USA),USA,3 August 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented other (1),Warning,—
+504,State v. Davis,CA Ohio (USA),USA,3 August 2026,2026,Pro Se Litigant,Unidentified,Misrepresented Case Law (1),,—
+505,"Damon Forney v. Township of Cary, North Carolina",E.D. North Carolina (USA),USA,3 August 2026,2026,Lawyer,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Adverse Costs Order; Bar Referral,1 USD ⓘ
+506,Unknown case name,CC Maryland (USA),USA,1 August 2026,2026,Lawyer,,Fabricated Case Law (1) False Quotes Case Law (1),Complaint from Attorney Grievance Commission,—
+507,Kevin Dale Higgins v. The State of Texas,CA Texas (USA),USA,31 July 2026,2026,Lawyer,Unidentified,Misrepresented Case Law (1),,—
+508,"The JAAW Group, LLC",GAO (USA),USA,31 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Warning,—
+509,"TOV Realty, LLC v. Suarez; Kosel Equity, LLC v. MacGregor",SC Connecticut (USA),USA,31 July 2026,2026,Lawyer,ChatGPT,Fabricated Case Law (1),6 hours CLE; Monetary Fine,1000 USD
+510,FJL v TGO,"Gauteng Division, Johannesburg (South Africa)",South Africa,31 July 2026,2026,Judge,Implied,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (3),Bar Referral,—
+511,"Fernando Justino Santana v. Shook Hardy & Bacon, et al.",S.D. New York (USA),USA,31 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+512,"Natashah Al-Ali v. CVS Pharmacy, Inc.",E.D. Michigan (USA),USA,31 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2) False Quotes Legal Norm (1) Misrepresented Case Law (1),Warning,—
+513,United States of America v. Eric Karnezis et al.,D. Oregon (USA),USA,31 July 2026,2026,Lawyer,Implied,False Quotes Case Law (1),Admonishment,—
+514,In re: Mahar,E.D. Virginia (Bankruptcy) (USA),USA,31 July 2026,2026,Lawyer,Implied,"Fabricated Case Law (1) Misrepresented Case Law (1), Exhibits or Submissions (1)",,—
+515,Mendel S. v. Faigy S.,Family Court New York (USA),USA,31 July 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1) Misrepresented Case Law (1),Monetary Sanction,1000 USD
+516,Harris v. Bank of America,N.D. Mississippi (USA),USA,30 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2),Warning,—
+517,First Community Credit Union v. Ashley Smith,CA Wisconsin (USA),USA,30 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Warning,—
+518,"In the Interest of Q.C. and P.C., Children",CA Texas (USA),USA,30 July 2026,2026,Lawyer,Implied,Fabricated Case Law (1) False Quotes Case Law (1),,—
+519,"Nirav Modi v. Richard Levin, Trustee for the Liquidating Trust of Firestar Diamond, Inc.",S.D. New York (USA),USA,30 July 2026,2026,Pro Se Litigant,Unidentified,False Quotes Case Law (1) Misrepresented Case Law (2),,—
+520,Carey v. Breakell et al.,D. Utah (USA),USA,30 July 2026,2026,Lawyer,Implied,Fabricated Case Law (2) Misrepresented Case Law (1),,—
+521,"In the Interest of S.M.T. and S.J.T., Children",CA Texas (USA),USA,30 July 2026,2026,Lawyer,Implied,False Quotes Case Law (2) Misrepresented Case Law (3),3 hours CLE,—
+522,Cole v. Lee,CA Illinois (USA),USA,30 July 2026,2026,Pro Se Litigant,Implied,Misrepresented Case Law (6),Brief struck,—
+523,Harding Place Multifamily Partners v. Samuel Robinson,CA Tennessee (USA),USA,29 July 2026,2026,Pro Se Litigant,Implied,"Fabricated Case Law (2) False Quotes Case Law (1), Legal Norm (1)",,—
+524,Danielle Maloit v. Frank Daniel Maloit,D. Colorado (USA),USA,29 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (7) Misrepresented Case Law (1),Order to Show Cause,—
+525,Shantell Robinson v. Oglala Sioux Tribe et al.,CA 10th Cir. (USA),USA,29 July 2026,2026,Pro Se Litigant,Implied,"Fabricated Case Law (1), Exhibits or Submissions (1) False Quotes Case Law (1) Misrepresented Case Law (1)",,—
+526,Terence A. Gragston v. Amazon LLC,S.D. Ohio (USA),USA,29 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+527,Scott v. Illinois Human Rights Comm’n,CA Illinois (USA),USA,28 July 2026,2026,Lawyer,ChatGPT,"Fabricated Case Law (2), Legal Norm (7) False Quotes Case Law (1) Misrepresented Case Law (4)",Monetary Fine; Bar Referral,15000 USD
+528,Toronto Standard Condominium Corporation No. 2143 v. Robibaro,Ontario Condominium Authority Tribunal (Canada),Canada,28 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+529,Alexander M. v. Frank Bisignano,D. Maine (USA),USA,28 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+530,Owen v. Askew et al.,D. Oregon (USA),USA,28 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Warning,—
+531,Michael L. Ruiz v. Magellan Financial & Insurance Services (1),D. Arizona (USA),USA,28 July 2026,2026,Lawyer,Claude AI,Fabricated Legal Norm (1) False Quotes Case Law (3),Order to Show Cause,—
+532,"Transcontinental Realty Investors, Inc., et al. v. Daniel J. Moos",N.D. Texas (USA),USA,28 July 2026,2026,Lawyer,Implied,Fabricated Case Law (1),Admonishment,—
+533,"Campbell v. TidalHealth, Inc.",D. Maryland (USA),USA,28 July 2026,2026,Pro Se Litigant,Unidentified,Misrepresented Case Law (2),Warning,—
+534,"Guedea v. Reno-Tahoe Airport Authority, et al.",D. Nevada (USA),USA,28 July 2026,2026,Lawyer,Implied,False Quotes Case Law (2),Admonishment,—
+535,Cindy Vanessa Venegas Martínez v. Flerida Paola Morales Picado,TA San José (Costa Rica),Costa Rica,28 July 2026,2026,Lawyer,Implied,Fabricated Case Law (1) Misrepresented Legal Norm (1),,—
+536,"Lichfield v. Kubler; Netflix, Inc.",CA 10th Cir. (USA),USA,27 July 2026,2026,Lawyer,Implied,Fabricated Case Law (1) False Quotes Case Law (1),Admonishment,—
+537,Beslissing in de zaak 26-379/DB/LI/D,Raad van Discipline (Netherlands),Netherlands,27 July 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1) Misrepresented Case Law (1),Reprimand; Monetary Fine,1250 EUR
+538,Ally Bank v. Serge N. Ngouambe,CA Minnesota (USA),USA,27 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Doctrinal Work (1),,—
+539,"Ponder v. BCG Equities, LLC",E.D. Michigan (USA),USA,27 July 2026,2026,Pro Se Litigant,Implied,False Quotes Case Law (1),Warning,—
+540,In the Matter of Brian E. Mitchell,USPTO (USA),USA,27 July 2026,2026,Lawyer,Unidentified,Fabricated Exhibits or Submissions (1),Public reprimand,—
+541,"Joann LeDoux v. Outliers, Inc. (1)",W.D. Washington (USA),USA,24 July 2026,2026,Lawyer,"ChatGPT, Claude","Fabricated Case Law (1), Doctrinal Work (1), Legal Norm (1) False Quotes Case Law (4), Exhibits or Submissions (1)",Monetary Sanction,3000 USD
+542,Kimberly A. Graves v. Pacific Gas and Electric Company,E.D. California (USA),USA,24 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2) Misrepresented Case Law (1),Admonishment & Warning,—
+543,"Yoon v. The Owners, Strata Plan NW86",Civil Resolution Tribunal (Canada),Canada,24 July 2026,2026,Pro Se Litigant,Implied,"Fabricated Case Law (2), Legal Norm (1)",,—
+544,"Brantford (City) v. Doolittle, 2026 ONCJ 440",Ontario CJ (Canada),Canada,24 July 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1) Misrepresented Case Law (1),,—
+545,Lodhia v Twelve Trees,King's Bench (UK),UK,24 July 2026,2026,Pro Se Litigant,Unidentified,"Fabricated Case Law (1), Exhibits or Submissions (5)",Costs Order; 3-year General Civil Restraint Order; Bar Referral,—
+546,Mary C. Graves v. Brian K. Graves,CA Illinois (3d) (USA),USA,23 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Admonishment,—
+547,"Hagan v. Black Diamond Experts, LLC",D. Utah (USA),USA,23 July 2026,2026,Lawyer,Implied,Fabricated Case Law (1),Admonishment & Warning,—
+548,"Catarina Almeida Porfirio v. Homeland Security, et al.",D. D.C. (USA),USA,23 July 2026,2026,Lawyer,Implied,Fabricated Case Law (2) False Quotes other (1) Misrepresented Case Law (1),,—
+549,CCDP v. Canada AG & Frantz Saint-Jean,Federal Court (Canada) (Canada),Canada,23 July 2026,2026,Pro Se Litigant,Unidentified,"Fabricated Case Law (1) Misrepresented Case Law (1), Exhibits or Submissions (1)",Adverse Costs Order,500 CAD
+550,Nationwide Mutual Insurance Company v. Kardosh,E.D. Pennsylvania (USA),USA,23 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+551,WEQ v Medical Board of Australia,Victoria SC (Australia),Australia,23 July 2026,2026,Pro Se Litigant,Unidentified,—,,—
+552,Pravesh Koonjah v GPC Asia Pacific Pty Ltd,Fair Work Commission (Australia),Australia,23 July 2026,2026,Pro Se Litigant,Implied,Fabricated Exhibits or Submissions (1) False Quotes Case Law (1) Misrepresented Case Law (2),,—
+553,"Garciduenas v. Matrix New World Engineering, Inc.",CA Arizona (1d) (USA),USA,23 July 2026,2026,Lawyer,Implied,Fabricated Case Law (2) False Quotes Case Law (2),Admonishment,—
+554,iHEAT.ME LTD v The Commissioners for His Majesty’s Revenue and Customs,First-tier Tribunal (Tax Chamber) (UK),UK,23 July 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1),,—
+555,III SA/Kr 488/26,WSA w Krakowie (Poland),Poland,23 July 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1) Misrepresented Case Law (2),,—
+556,"Rose Lannquist Gouldy v. Timothy M. Chiasson, et al.",CA Florida (4d) (USA),USA,22 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2) False Quotes Case Law (2),Order to show cause to consider barring the pro se litigant from future filings,—
+557,Pamon v. United States Postal Service et al,N.D. Texas (USA),USA,22 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2),Monetary Sanction,610 USD
+558,"Gideon J. Sipin v. The Bank of New York Mellon Trust Company, N.A., et al.",N.D. Alabama (USA),USA,22 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Order to Show Cause,—
+559,Asif v Minister for Immigration and Citizenship,FedCFam (Australia),Australia,22 July 2026,2026,Pro Se Litigant,ChatGPT,Fabricated Case Law (3) Misrepresented Case Law (1),Higher costs because of AI misuse,1 AUD ⓘ
+560,In the Matter of a Hearing by a Panel of the Discipline Committee into the conduct of Denis Sawyer,Law Society of New Brunswick Discipline Committee (Canada),Canada,22 July 2026,2026,Lawyer,Implied,Fabricated Case Law (2),Notice of Complaint filed,—
+561,N°0035599-44.2017.8.16.0014,TJ Parana (Brazil),Brazil,22 July 2026,2026,Lawyer,Implied,Fabricated Case Law (2),Appeal Dismissed; Bar Referral,—
+562,Rodriguez v. Time Warner Entertainment,SC New York (USA),USA,22 July 2026,2026,Lawyer,Implied,Fabricated Case Law (1),,—
+563,Evans v. Robertson (4),E.D. Michigan (USA),USA,21 July 2026,2026,Pro Se Litigant,Implied,Misrepresented Case Law (3),Briefs (both sides) struck,—
+564,Merritt v. Moore,CA Tennessee (USA),USA,21 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1),Appeal dismissed and issues deemed waived in part because the brief contained inaccurate authorities,—
+565,以非药品冒充药品案,DC Yichang City (Hubei) (China),China,21 July 2026,2026,Lawyer,Unidentified,"Fabricated Case Law (1), Legal Norm (1) Misrepresented Case Law (2), Legal Norm (1)",Admonishment,—
+566,Shahin v Industrial Relations Secretary on behalf of Multicultural NSW (No.2),Industrial Relations Commission (NSW) (Australia),Australia,21 July 2026,2026,Pro Se Litigant,Unidentified,"Misrepresented Exhibits or Submissions (1), Legal Norm (1)",Adverse Inferences,—
+567,Goel v. The Minister of Citizenship and Immigration,Federal Court of Canada (Canada),Canada,21 July 2026,2026,Lawyer,Implied,Fabricated Case Law (1),,—
+568,Khan v. Howard County BAP,CA Maryland (USA),USA,20 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (4) False Quotes Case Law (2) Misrepresented Case Law (1),Briefs partly struck,—
+569,Abybatou Mbow v. Officer Michael Mackert et al. (2),D. Maryland (USA),USA,17 July 2026,2026,Lawyer,Implied,Fabricated Case Law (1),Admonishment,—
+570,Erik Arthur Otteson v. JPMorgan Chase Bank NA,D. Arizona (USA),USA,17 July 2026,2026,Pro Se Litigant,Implied,False Quotes Case Law (1),Warning,—
+571,"Haddadi et al. v. Soleimani et al., 2026 ONSC 3920",DC Ontario (Canada),Canada,17 July 2026,2026,Lawyer,Implied,"Fabricated Case Law (1), Legal Norm (1)",No award of costs as sanctio,—
+572,W.P.(C) 6049/2026 & W.P.(C) 6051/2026,High Court of Delhi (India),India,17 July 2026,2026,Judge,Implied,Fabricated Case Law (6),Impugned order set aside and matter remanded for fresh decision,—
+573,"Izzeddin Ahmed Abdulghaffar Daghra v. Steve Hinkley, et al.",W.D. Michigan (USA),USA,16 July 2026,2026,Governement Lawyer,Implied,Fabricated Case Law (2),Admonishment,—
+574,Giggs v. Michel (dba Soma MD Advanced Medical Aesthetics),CRT (Canada),Canada,16 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Legal Norm (1),,—
+575,בדש נ' אוחנה,"Magistrate's Court, Tel Aviv-Jaffa (Israel)",Israel,16 July 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1),False citations struck,—
+576,Lohbeck v. CSL Plasma Inc.,E.D. California (USA),USA,16 July 2026,2026,Pro Se Litigant,Implied,"False Quotes Case Law (1) Misrepresented Case Law (1), Exhibits or Submissions (1)",Warning,—
+577,"Shaddai Harris v. Iliac, LLC",CA Texas (USA),USA,16 July 2026,2026,Pro Se Litigant,Implied,Misrepresented Case Law (1),,—
+578,Chryshawna A. and Jeremy Webb v. Sullivan County Assessor,Tax Court Indiana (USA),USA,16 July 2026,2026,Pro Se Litigant,Implied,Misrepresented Legal Norm (1),Admonishment & Warning,—
+579,Cames et al. v. Lowe's Home Centers,M.D. Florida (USA),USA,16 July 2026,2026,Lawyer,Implied,Misrepresented Case Law (3),Warning,—
+580,Ammann v. Markel Insurance Company,N.D. Ohio (USA),USA,16 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+581,Emmanuel Tischler v Avada Traffic Pty Ltd,Fair Work Commission (Australia),Australia,16 July 2026,2026,Pro Se Litigant,Google AI,"Misrepresented Exhibits or Submissions (1), Legal Norm (1)",,—
+582,In re Bernardo Romero,7th Cir. CA (USA),USA,16 July 2026,2026,Lawyer,Implied,Fabricated Case Law (1),,—
+583,Dineen/Shibata v. Kotchka,CA Arizona (1d) (USA),USA,15 July 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1) Misrepresented Case Law (1),Adverse Costs Order,—
+584,State v. Dixon,CA Oregon (USA),USA,15 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Citation Struck; Monetary Fine,100 USD
+585,Arrieta v. Cervantes,CA Arizona (USA),USA,15 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2),Adverse Costs Order,1 ⓘ
+586,Rebecca Jean v. Seattle Credit Union,W.D. Washington (USA),USA,15 July 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1),Brief Struck; Severe Warning,—
+587,"Minhye Park v. Hon. Barrington D. Parker, et al.",S.D. New York (USA),USA,15 July 2026,2026,Lawyer,GPT-3.5,Fabricated Case Law (1),Bar Referral,—
+588,Valurie Kaye Mettler v. Michigan State Police et al.,CA Indiana (USA),USA,15 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Admonishment,—
+589,Mullins v. Duquesne University of the Holy Spirit,W.D. Pennsylvania (USA),USA,15 July 2026,2026,Pro Se Litigant,Claude,Misrepresented Case Law (4),Motion to strike denied,—
+590,"Christine Thomas v. United States Department of Justice, et al.",E.D. North Carolina (USA),USA,15 July 2026,2026,Governement Lawyer,Implied,Fabricated Case Law (1),Apologies,—
+591,"Niyonkuru v Early Childhood Regulatory Authority, Department of Education",Queensland CAT (Australia),Australia,15 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+592,"Tekway, Inc. v. AT&T Services, Inc.",N.D. Illinois (USA),USA,14 July 2026,2026,Lawyer,Implied,Fabricated Case Law (1),,—
+593,"In re Rosslyn2016, LLC, et al.",S.D. Texas (Bankruptcy) (USA),USA,14 July 2026,2026,Lawyer,Westlaw Precision,Fabricated Case Law (3) Misrepresented Case Law (2),CLE on generative AI; Civil Contempt; Adverse Costs Order,29877 USD
+594,Immigration Case,First-Tier Immigration Tribunal (UK),UK,14 July 2026,2026,Governement Lawyer,,Fabricated Exhibits or Submissions (1),,—
+595,Broadwater Tower,Queensland's BCCMC (Australia),Australia,14 July 2026,2026,Pro Se Litigant,Unidentified,"Fabricated Case Law (1), Legal Norm (1)",Warning,—
+596,Thompson v. County of San Diego,CA California (4d) (USA),USA,14 July 2026,2026,Lawyer,Lexis+ with Protégé,False Quotes Case Law (6) Misrepresented Case Law (4),Counsel withdrew the unsupported quotations and citations,—
+597,"Salvador Guzman v. Lithia Motors, Inc., et al.",SC California (USA),USA,14 July 2026,2026,Lawyer,Unidentified,—,,—
+598,James F. v. Commissioner of Social Security,E.D. Michigan (USA),USA,13 July 2026,2026,Lawyer,Unidentified,Fabricated Exhibits or Submissions (3),CLE,—
+599,"Paige Warthen v. Barclays Bank Delaware (Warthen I, II, III)",D. Maryland (USA),USA,13 July 2026,2026,Pro Se Litigant,Implied,Fabricated Legal Norm (1),Warning,—
+600,"Whyte et al. v. MK United, Inc. et al.",S.D. Florida (USA),USA,13 July 2026,2026,Lawyer,Implied,Fabricated Case Law (2),,—
+601,M J Molawa and Others v Matjhabeng Local Municipality,Labour Court (Durban) (South Africa),South Africa,13 July 2026,2026,Judge,Implied,Fabricated Case Law (2) Misrepresented Case Law (1),,—
+602,Appeal of PDO Ahuska Joint Venture LLC,ASBCA (USA),USA,13 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (4),Citations struck,—
+603,"Akerlund v. Atlas Air, Inc., et al.",11th Cir. CA (USA),USA,10 July 2026,2026,Lawyer,Implied,Fabricated Case Law (8),Bar Referral,—
+604,"Marion Parnell, Jr. v. Florida Department of Corrections",11th Cir. CA (USA),USA,10 July 2026,2026,Lawyer,Implied,Fabricated Case Law (1) False Quotes Case Law (1),Brief partly Struck; Adverse Costs Order; Bar Referral,—
+605,Del Biaggio v. Bansen,CA California (4d) (USA),USA,10 July 2026,2026,Lawyer,Unidentified,False Quotes Case Law (2) Misrepresented Case Law (1),Monetary Sanction,1500 USD
+606,"Cartagena v. Dixon, Blackburn, and T.A. Blackburn Law (2)",S.D. New York (USA),USA,10 July 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1) False Quotes Case Law (1),Motion Struck; Bar Referral,—
+607,John P. Chapman v. Officer Decker et al.,S.D. Illinois (USA),USA,10 July 2026,2026,Lawyer,Implied,Fabricated Case Law (1) Misrepresented Case Law (3),Warning,—
+608,Holmes v. Cape Meadows Apartments HRMS,E.D. Missouri (USA),USA,10 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+609,"Birsingh v. Little Wheel, LLC, et al.",M.D. Pennsylvania (USA),USA,10 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Legal Norm (1),Warning; Case dismissed with prejudice,—
+610,Teresa Jewel Whitten v. Kristopher Brian Everitt,CA Kentucky (USA),USA,10 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2) Misrepresented Case Law (3),Warning,—
+611,Cheryl O’Donnell v. Hope Clough,SC Vermont (USA),USA,10 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+612,In re Lisa Cato,D. D.C. (Bankruptcy) (USA),USA,10 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2),Motion for Sanctions denied,—
+613,Kilongozi v. Minister for Citizenship,Federal Court (Canada),Canada,10 July 2026,2026,Lawyer,Implied,Fabricated Case Law (1),,—
+614,In re the Marriage of Young,CA Washington (USA),USA,9 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2),,—
+615,"In the Interest of Q.C. and P.C., Children",CA Texas (USA),USA,9 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1),,—
+616,SARL Galvalux c. Urssaf,CA Douai (France),France,9 July 2026,2026,Pro Se Litigant,Implied,Fabricated Exhibits or Submissions (1),Evidence rejected,—
+617,"Michigan MM, Inc. v. Alea Properties",CA Michigan (USA),USA,9 July 2026,2026,Lawyer,Implied,"False Quotes Case Law (1), Legal Norm (1) Misrepresented Case Law (6), Legal Norm (2)",Both parties filed notices of errata,—
+618,Cynthia Hulse-Gibson v. Charlie Hulse,CA Florida (2d) (USA),USA,8 July 2026,2026,Pro Se Litigant,Implied,Misrepresented Case Law (1),Warning,—
+619,"GS Holistic, LLC v. AAR Management LLC, et al.",S.D. Texas (USA),USA,8 July 2026,2026,Lawyer,Implied,Misrepresented Case Law (5),Admonishment,—
+620,"Burlingame v. Argo Private Client Group Ltd, et al.",N.D. Ohio (USA),USA,8 July 2026,2026,Lawyer,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Warning,—
+621,Tobosaru v Romania; Tofan v Romania,High Court (UK),UK,8 July 2026,2026,Lawyer,Unidentified,Fabricated Case Law (2),,—
+622,"John Hurt v. Ampcus, Inc.",E.D. Texas (USA),USA,8 July 2026,2026,Pro Se Litigant,Implied,Fabricated Exhibits or Submissions (1) False Quotes Case Law (1),Admonishment,—
+623,Recurso de Suplicación 0005472/2025,T.S.X. Galicia (Spain),Spain,7 July 2026,2026,Lawyer,Implied,Fabricated Case Law (6),Bar Referral,1800 EUR
+624,Laxton Construction Pty Ltd v EcoFit Electrical Pty Ltd,Victoria CAT (Australia),Australia,7 July 2026,2026,Pro Se Litigant,Unidentified,"Misrepresented Case Law (1), Legal Norm (2)",,—
+625,Penland v. United States,Court of Federal Claims (USA),USA,7 July 2026,2026,Lawyer,Implied,Misrepresented Case Law (6),Monetary Fine; Adverse Costs Order,5000 USD
+626,AS v Secretary of State for the Home Department,Upper Tribunal (Immigration and Asylum Chamber) (UK),UK,7 July 2026,2026,Lawyer,Implied,"Fabricated Case Law (1), Exhibits or Submissions (2)",Show Cause Order,—
+627,Kevin Krzeminski v. Janine McQuillan,SC New York (USA),USA,6 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Warning,—
+628,Adeleke v. Minister of Citizenship,Federal Court (Canada),Canada,6 July 2026,2026,Lawyer,Implied,Misrepresented Case Law (1),Warning,—
+629,N° 2024002792,T. com. Castres (France),France,6 July 2026,2026,Lawyer,Implied,"Fabricated Case Law (1), Exhibits or Submissions (1)",,—
+630,"Swinney v. JHOC, Inc.",CC Copiah County Mississippi (USA),USA,6 July 2026,2026,Lawyer,Implied,False Quotes Case Law (2) Misrepresented Case Law (3),,—
+631,14095863 Canada Inc v Moosehead Breweries Limited,Trademarks Opposition Board (Canada),Canada,3 July 2026,2026,Pro Se Litigant,Implied,"Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Exhibits or Submissions (1), Legal Norm (1)",,—
+632,Miles (a pseudonym) v Saunders (a pseudonym),VCC (Australia),Australia,3 July 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (3),,—
+633,Pooja Ramesh Singh v. Jammu and Kashmir Bank Ltd. & Anr.,Supreme Court (India),India,2 July 2026,2026,Judge,Implied,Fabricated Case Law (3) False Quotes Case Law (3),NCLT and NCLAT judgments set aside,—
+634,Patterson v. Nuvision Credit Union,CA California (4d) (USA),USA,2 July 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (7) False Quotes Case Law (4) Misrepresented Case Law (1),Monetary sanction; Bar Referral (UPL),500 USD
+635,Jovanovic v Hobart City Council [2026] TASSC 39,TASSC (Australia),Australia,2 July 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1),Admonishment,—
+636,Nikolaou v State Trustees Limited,Victoria SCA (Australia),Australia,2 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+637,Corrales v BPG Inspection,CA Colorado (USA),USA,2 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Admonishment,—
+638,"Pedro Paulo Mansur Pagano Sampaio v. Wells Fargo Bank, N.A., et al.",C.D. California (USA),USA,2 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Order to Show Cause,—
+639,Aragon v. Industrial Claim Appeals Office,CA Colorado (USA),USA,2 July 2026,2026,Lawyer,Implied,False Quotes Case Law (2),Warning,—
+640,Jordan Slach v. City of Battle Ground,W.D. Washington (USA),USA,2 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2),Warning,—
+641,"Edwards v. De Cubas & Lewis, P.A.",M.D. Florida (USA),USA,1 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2),Warning,—
+642,"Gregory Ashley Moyer v. James V. Murray, et al.",10th Cir. CA (USA),USA,1 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+643,Ba v Sterling Parts Australia Pty Ltd,Family Court (Australia),Australia,1 July 2026,2026,Pro Se Litigant,Unidentified,Fabricated Exhibits or Submissions (5),,—
+644,Helm No. 21 Pty Limited v Mosman Municipal Council,NSW LEC (Australia),Australia,1 July 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),,—
+645,BFG Corporation v. Pierce RE Holdings et al.,N.D. Illinois (USA),USA,30 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Warning,—
+646,"Susan Elizabeth Duve v. William Charles Forrest, et al.",S.D. Texas (USA),USA,30 June 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Legal Norm (1),Warning,—
+647,Rene Carbonell v. United States of America,W.D. Texas (USA),USA,30 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),No sanctions,—
+648,"P-Three Development, LLC v. Therm Flo, Inc.",CA Illinois (USA),USA,30 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (4) False Quotes Case Law (2) Misrepresented Case Law (3),Brief Struck,—
+649,"Yuri Petrini v. City of Biloxi, Mississippi, et al.",S.D. Mississippi (USA),USA,30 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Exhibits or Submissions (1),Warning,—
+650,State of Missouri v. Timothy H. Moore,CA Missouri (USA),USA,30 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (2),Appeal Dismissed,—
+651,"Cornelia O. Barnes v. Frank Williams, et al.",N.D. Alabama (USA),USA,30 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (2),Warning,—
+652,Kay v Association of Academic Staff University of Alberta and University of Alberta (Board of Governors),Alberta LRB (Canada),Canada,30 June 2026,2026,Lawyer,Implied,Misrepresented Case Law (2),Warning,—
+653,XPR v XPQ,Family Court (Singapore),Singapore,30 June 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1),Order to disclose AI use,—
+654,Wagner v. Robinson,CA New Mexico (USA),USA,29 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Admonishment,—
+655,USA v. Organes,N.D. Illinois (USA),USA,29 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1),,—
+656,"Michael J. Cross v. PHH Mortgage Corporation, et al.",D. Oregon (USA),USA,29 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Admonishment,—
+657,Marquez v. Dreiling,D. Kansas (USA),USA,29 June 2026,2026,Lawyer,Implied,False Quotes Case Law (1),No sanction imposed,—
+658,Moosehead Breweries Limited v 14095863 Canada Inc.,Trademarks Opposition Board (Canada),Canada,29 June 2026,2026,Pro Se Litigant,Implied,"Fabricated Case Law (1), Legal Norm (1) Misrepresented Case Law (1)",Adverse Costs Order,5575 CAD
+659,Chilly Moose Ltd. v Moosehead Breweries Limited,Trademarks Opposition Board (Canada),Canada,29 June 2026,2026,Pro Se Litigant,Implied,"Fabricated Exhibits or Submissions (1) False Quotes Case Law (1) Misrepresented Case Law (1), Legal Norm (1)",Adverse Costs Order,2975 CAD
+660,BFF Finance Iberia v. Junta de Comunidades de Castilla-La Mancha,Tribunal Supremo (Spain),Spain,29 June 2026,2026,Lawyer,Implied,False Quotes Case Law (1),,—
+661,Yuliana Padilla González v. Sergio Alejandro Vargas Vargas,CA San José (Costa Rica),Costa Rica,29 June 2026,2026,Lawyer,Implied,Fabricated Case Law (2) Outdated Advice Repealed Law (1),Warning,—
+662,Jaime Alexander Davidson v. Nayeli Nadir Chang-Warner,CA Florida (6d) (USA),USA,26 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Order to show cause,—
+663,Barari v. Burgess,CA Arizona (1d) (USA),USA,26 June 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1) Misrepresented Case Law (1),Brief Struck,—
+664,Ex parte A.I.F.-H. f/k/a A.I.F.,CA Alabama (USA),USA,26 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (1),,—
+665,Peterkin et al v. McIntyre et al,D. New Jersey (USA),USA,26 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2) False Quotes Case Law (1),Warning,—
+666,"Cavalry SPV I, LLC v. James K. Bernard Jr.",CA Illinois (USA),USA,26 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (3) False Quotes Case Law (1) Misrepresented Case Law (1),Admonishment,—
+667,Morgan v. Jones,Ohio (USA),USA,26 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1),,—
+668,"Nady v. Al Sadi, 2026 ONSC 3760",Ontario SCJ (Canada),Canada,26 June 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (1),AI misuse increasing adverse costs award,1 CAD ⓘ
+669,Crescendo Education v. KTC Human Resource Consultants,High Court Malaya (Malaysia),Malaysia,26 June 2026,2026,—,ChatGPT,—,,—
+670,"Reginald Grant v. Amazon.com Services, L.L.C.",5th Cir. CA (USA),USA,25 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+671,Paris v. Paris,CA Texas (USA),USA,25 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+672,"Appellant v. Director, Ontario Disability Support Program",Social Benefits Tribunal (Ontario) (Canada),Canada,25 June 2026,2026,Pro Se Litigant,Implied,Misrepresented Case Law (1),,—
+673,K… A… c. Retraite Québec,QC TAQ (Canada),Canada,25 June 2026,2026,Pro Se Litigant,Unidentified,"False Quotes Case Law (1) Misrepresented Legal Norm (1), other (1)",,—
+674,Kim v. Wexel,CA Georgia (USA),USA,24 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+675,"Jay Folse v. Governor Sproul Associates, A Pennsylvania Limited Partnership",E.D. Pennsylvania (USA),USA,24 June 2026,2026,Pro Se Litigant,Implied,Misrepresented Case Law (1),Warning,—
+676,"Allahgehovah Jones v. City of Moore, et al.",W.D. Oklahoma (USA),USA,24 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (3) False Quotes Case Law (2),,—
+677,Landberg v City of New York,CA NY (2d) (USA),USA,23 June 2026,2026,Lawyer,Unidentified,Fabricated Case Law (3) Misrepresented Case Law (2),Monetary Sanction,10500 USD
+678,Trina R. Patterson v. Digital Federal Credit Union,CA California (4d) (USA),USA,23 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (3) False Quotes Case Law (1) Misrepresented Case Law (1),Warning,—
+679,"Rodney Herod v. Hobby Lobby Stores, Inc.",N.D. Texas (USA),USA,23 June 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1),,—
+680,"Compania General de Combustibles S.A., et al. v. RGR Global Logistics, LLC, et al.",S.D. Texas (USA),USA,23 June 2026,2026,Lawyer,Implied,Fabricated Case Law (1),Order to Explain,—
+681,"Oliver Complot and Corina Tolamaa v. Credit Control, LLC and LVNV Funding LLC",D. Arizona (USA),USA,23 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2),Warning,—
+682,"Xinyue Hippe v. Retention Brands, LLC",E.D. Wisconsin (USA),USA,23 June 2026,2026,Lawyer,Implied,Fabricated Case Law (2) Misrepresented Case Law (2),Order to Show Cause,—
+683,I FZ 104/26 - Postanowienie NSA,Naczelny Sąd Administracyjny (Poland),Poland,23 June 2026,2026,Lawyer,Implied,Misrepresented Case Law (3),,—
+684,Ederaldo Cirino da Luz v. Joaquim Cirino da Luz et al.,TJ Parana (Brazil),Brazil,23 June 2026,2026,Lawyer,Unidentified,"Fabricated Case Law (1) Misrepresented Case Law (2), Legal Norm (1)",Monetary Fine; Bar Referral,1 BRL ⓘ
+685,"Adrienne Hankins v. Dentons US LLP, et al.",N.D. California (USA),USA,22 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+686,Zhdanovich-Doty v. Provident Life and Accident Insurance Company,N.D. California (USA),USA,22 June 2026,2026,Lawyer,Implied,Fabricated Case Law (1),Warning,—
+687,Hoagland Family Limited Partnership v. Town of Clear Lake,CA Indiana (USA),USA,22 June 2026,2026,Lawyer,Implied,Fabricated Case Law (1),Admonishment,—
+688,"FHMC, LLC et al. v. Blue Cross and Blue Shield of Arizona, Inc.",CA Arizona (1d) (USA),USA,22 June 2026,2026,Lawyer,Implied,Fabricated Case Law (5),Bar Referral,—
+689,"Euphoric, LLC et al. v. Westport Community Improvement District, et al. (2)",W.D. Missouri (USA),USA,22 June 2026,2026,Lawyer,Implied,Fabricated Case Law (1) False Quotes Case Law (3) Misrepresented Case Law (2),Order to Show Cause,—
+690,M.W. v. Director of the National Tax Information,WSA w Krakowie (Poland),Poland,19 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1),,—
+691,In re the Marriage of Cristina Anderson and Edward Allyn Volovlek,CA Colorado (USA),USA,18 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (3),Warning,—
+692,"Preston House v. TH Foods, Inc.",D. Nevada (USA),USA,18 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2) False Quotes Case Law (7),Briefs struck; Warning,—
+693,"Jonathan David Deak v. Mike Schuitema, et al.",W.D. Michigan (USA),USA,18 June 2026,2026,Pro Se Litigant,Implied,Fabricated other (1) False Quotes Case Law (1),,—
+694,"Progressive Northern Insurance Company v. Tony Pete Flores, et al.",D. Nevada (USA),USA,18 June 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1) False Quotes Case Law (1),Warning,—
+695,"Paulk v. Larva Labs, LLC",S.D. Florida (USA),USA,18 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Preapproval requirements and a handwritten-opposition requirement,—
+696,"Joyce Barber v. Lawrence J. Morawa, MD",CA Michigan (USA),USA,17 June 2026,2026,Lawyer,Unidentified,Fabricated Case Law (4) False Quotes Case Law (1) Misrepresented Case Law (1),Case remanded to consider sanctions; Bar Referral,—
+697,K.W. v. Ringwood Board of Education,D. New Jersey (USA),USA,16 June 2026,2026,Lawyer,Implied,Fabricated Case Law (1) False Quotes Case Law (6) Misrepresented Case Law (5),Warning,—
+698,"Jacob Doe v. The University of North Carolina System, et al.",W.D. North Carolina (USA),USA,16 June 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (1),No sanction (but strong disappointment),—
+699,Campbell v Reset Society of Calgary,HRT Alberta (Canada),Canada,16 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),,—
+700,Shaabouk v. Canada Revenue Agency et al.,Federal Court of Canada (Canada),Canada,20 November 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Applicant ordered to pay $500 in costs.,1 ⓘ
+701,Vicky Rodriguez et al. v. Roseanna Rodriguez,CA California (5d) (USA),USA,19 November 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+702,La Rose v. His Majesty the King,Federal Court (Canada),Canada,18 November 2026,2026,Expert,,—,,—
+703,The Poinciana Penthouse Villas,Queensland BCCMC (Australia),Australia,13 November 2026,2026,Pro Se Litigant,Implied,Fabricated Legal Norm (1) Misrepresented Legal Norm (2),,—
+704,Mitchell Fuller v Madison Branson Lawyers Pty Ltd,Fair Work Commission (Australia),Australia,11 November 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Adverse Costs Order,22500 AUD
+705,"Diego Fernando Niño Mejía v. Tribunal Administrativo de Cundinamarca, Sección Primera, Subsección A",Consejo de Estado (Colombia),Colombia,29 October 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (2) Misrepresented Case Law (2),Warning,—
+706,Luz Mabel Godoy Díaz v. Everardo Alfredo Godoy Díaz et al.,TS Bogotá (Colombia),Colombia,27 October 2026,2026,Lawyer,Implied,Fabricated Case Law (6) Misrepresented Case Law (1),Order to Explain,—
+707,Hugo Alfonso Vélez Vélez y otros v. Pablo Andrés Giraldo Giraldo,TS Medellín (Colombia),Colombia,26 October 2026,2026,Lawyer,Implied,Fabricated Case Law (4) Misrepresented Case Law (1),Bar Referral,—
+708,A2600208,BC WCAT (Canada),Canada,23 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (2),The appeal was denied; no sanction was imposed for the citations.,—
+709,International Logistic MD S.A.S. v. Seguros Comerciales Bolívar S.A.,Bogotá (Colombia),Colombia,19 October 2026,2026,Lawyer,Implied,False Quotes Case Law (6),Warning,—
+710,"Domingo Barraza Cadena y otros v. Concejo Distrital de Barranquilla y Distrito Especial, Industrial y Portuario de Barranquilla",TS Barranquilla (Colombia),Colombia,9 October 2026,2026,Lawyer,Implied,False Quotes Case Law (2),Admonishment,—
+711,DXNQZ and National Disability Insurance Agency (NDIS),ART Australia (Australia),Australia,7 October 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1),,—
+712,Health Care Complaints Commission v French,NSW CAT (Australia),Australia,6 October 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Suspension,—
+713,AECSA S.A.S. v. Diana Rocío Rubiano Martínez,Bogotá (Colombia),Colombia,6 October 2026,2026,Pro Se Litigant,Implied,False Quotes Legal Norm (1),,—
+714,Sandra Milena Barrero Rengifo v. Enrique Humberto Lugo,Cartago (Colombia),Colombia,1 October 2026,2026,Lawyer,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),,—
+715,Maloney v CharterLaw Legal Pty Limited,FCA (Australia),Australia,29 September 2026,2026,Lawyer,Barrister AI,Misrepresented Case Law (3),The Court cautioned practitioners to verify AI-generated content; no sanction was imposed.,—
+716,"Ruth Schaefer, Executor of the Estate of Gordon Charlie v The State Coroner of Queensland",SC Queensland (Australia),Australia,29 September 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2) Misrepresented Case Law (1),,—
+717,Sociedad Inversiones Nuevo Cauca – en liquidación v. Juan Cristobal Velasco Cajiao y otra,Popayán (Colombia),Colombia,28 September 2026,2026,Lawyer,Implied,Fabricated Case Law (1),Warning,—
+718,Raghib v Stantec Australia (Costs),FCA (Australia),Australia,24 September 2026,2026,Pro Se Litigant,Unidentified,Fabricated Exhibits or Submissions (1),Adverse Costs Order,45000 AUD
+719,Ever Campo Rosas y Jimena Agredo Rivera c. Asociación de Usuarios del Acueducto Rural “El Saladito” de Timbío – Cauca,TS Distrito Judicial de Popayán (Colombia),Colombia,23 September 2026,2026,Lawyer,Implied,"Fabricated Case Law (2), Doctrinal Work (1) Misrepresented Case Law (1)",Bar Referral,—
+720,Verissimus & Polycarpe [2026] FedCFamC1A 166,FCFA (Australia),Australia,16 September 2026,2026,Pro Se Litigant,Unidentified,—,,—
+721,NNA S.M.B. v. Humberto Márquez Peñaloza,Cartagena (Colombia),Colombia,15 September 2026,2026,Lawyer,Implied,Fabricated Legal Norm (1) Misrepresented Legal Norm (1),Required to verify future legal citations.,—
+722,Siderúrgica del Occidente S.A.S. (SIDOC S.A.S.) v. Aceros P&G S.A.S. and Jhoann Eduardo Portela Vargas,TS Ibagué (Colombia),Colombia,28 August 2026,2026,Lawyer,Implied,Fabricated Case Law (2) Misrepresented Case Law (2),Admonishment,—
+723,Jairo Nieto García y otros contra José Alfonso Nieto Melo y otros,TS Bogotá (Colombia),Colombia,14 August 2026,2026,Lawyer,Implied,Fabricated Case Law (6),Admonishment,—
+724,Iván Enrique Sandoval Hernández v. Umaña Gómez & Cía. Ltda.,Bogotá (Colombia),Colombia,11 August 2026,2026,Judge,Implied,Fabricated Case Law (1),Warning,—
+725,"Carlos Andrés Rivera Ferrín, Radicación No. 760012502000202500942 01",Comisión Nacional de Disciplina Judicial (Colombia),Colombia,29 July 2026,2026,Lawyer,Implied,False Quotes Case Law (5),Bar Referral,—
+726,Banco Agrario de Colombia S.A. v. Miguel Andrés Beltrán Jiménez,"Togüí, Boyacá (Colombia)",Colombia,24 July 2026,2026,Lawyer,Implied,Fabricated Case Law (2),Warning,—
+727,Cajas Fuertes Ancla S.A.S. v. Franklin Anderson Lemús González and Seguros Generales Suramericana S.A.,TS Bogotá (Colombia),Colombia,10 July 2026,2026,Lawyer,Implied,Fabricated Case Law (1),Monetary Sanction; Bar Referral,1 ⓘ
+728,"Lina María Guarnizo Tovar v. Tribunal Administrativo de Cundinamarca, Sección Segunda, Subsección F",Consejo de Estado (Colombia),Colombia,9 July 2026,2026,Judge,Implied,Fabricated Case Law (1),,—
+729,Gilberto Antonio García Franco v. Dora Cecilia Galeano Agudelo y otros,TS Medellín (Colombia),Colombia,25 June 2026,2026,Lawyer,Implied,Fabricated Case Law (3) Misrepresented Case Law (2),Bar Referral,—
+730,Nelson Cuadrado Mayorga v. Juzgado Segundo de Familia de Fusagasugá,Corte Suprema de Justicia (Colombia),Colombia,25 June 2026,2026,Lawyer,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Bar Referral,—
+731,Banco Popular S.A. v. Pía Christilla Henao Keller,Juzgado Noveno Civil Municipal de Pereira (Colombia),Colombia,19 June 2026,2026,Lawyer,Implied,Fabricated Case Law (6),Bar Referral,—
+732,Héctor Vargas Gelves v. Guerrero Villamizar Valentín y otros,Cáchira (Colombia),Colombia,19 June 2026,2026,Lawyer,Implied,Fabricated Case Law (1),Bar Referral,—
+733,Rafael Antonio Lopez Vega v. Centro de Atención Neuropsiquiátrico de Ocaña S.A.S. y otros,Ocaña (Colombia),Colombia,18 June 2026,2026,Lawyer,Implied,Fabricated Case Law (1),,—
+734,Hayes v. Miller,CA Missouri (USA),USA,16 June 2026,2026,Lawyer,Implied,Fabricated Case Law (1),,—
+735,"OS-DB-JV-2, LLC",GAO (USA),USA,16 June 2026,2026,Lawyer,Unidentified,Fabricated Case Law (4),Warning,—
+736,Ngaruiya v. Gill,CA Arizona (1d) (USA),USA,16 June 2026,2026,Pro Se Litigant,Implied,"Fabricated Case Law (4) Misrepresented Case Law (2), Legal Norm (1)",Warning,—
+737,Holstein v. Holstein,CA Indiana (USA),USA,16 June 2026,2026,Lawyer,Implied,Fabricated Case Law (2) False Quotes Case Law (1),Admonishment,—
+738,XX v. YY,CA Maryland (USA),USA,16 June 2026,2026,Lawyer,Implied,Fabricated Case Law (1) False Quotes Case Law (2) Misrepresented Case Law (4),Bar Referral,—
+739,Polanco v. Brooklyn Rose LLC,SC New York (USA),USA,16 June 2026,2026,Lawyer,Implied,Fabricated Case Law (13) Misrepresented Case Law (10),Sanctions Hearing,—
+740,"Resolución N.º 01047-2026, Expediente 26-000160-0318-PA",Juzgado Especializado en Apelación de Pensiones Alimentarias (Costa Rica),Costa Rica,16 June 2026,2026,Lawyer,Implied,—,Bar Referral,—
+741,"David R. Pete v. Greg Abbott, et al.",E.D. Texas (USA),USA,15 June 2026,2026,Pro Se Litigant,Cetient,Fabricated Case Law (2),Monetary Sanctions,200 USD
+742,"Matthew Merz v. Harlyn Jenkins, Jillane Baros, Melinda Finn‑Kamerath",CA Washington (USA),USA,15 June 2026,2026,Pro Se Litigant,Implied,False Quotes Case Law (2) Misrepresented Case Law (1),Sanctions affirmed,—
+743,"Saini v. Army, Navy & Air Force Veterans in Canada Owls 306",Ontario HRT (Canada),Canada,15 June 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (2) Misrepresented Case Law (3),Admonishment,—
+744,Amazon.com Inc. et al. v. Kathy Q. Hao et al.,W.D. Washington (USA),USA,15 June 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Legal Norm (1),Brief Struck; Warning,—
+745,Andria Borsody v. Frontier Heritage Communities,10th Cir. CA (USA),USA,15 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Admonishment,—
+746,"Chapter Kris Jackson v. Santander Consumer USA Inc., et al.",10th Cir. CA (USA),USA,15 June 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1) False Quotes Case Law (2),Warning,—
+747,CX v Secretary of State for Justice,Reading Employment Tribunal (UK),UK,15 June 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1) Misrepresented Case Law (1),,—
+748,Kevin Leiske et al. v. Robert Gregory Kidd et al.,Delaware Ch. (USA),USA,13 June 2026,2026,Lawyer,Perplexity,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (1),Monetary Sanction,2500 USD
+749,Shaddai Harris v. Nadia Lyotard and Mitchell Sadler,CA Texas (USA),USA,12 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (3),Order to amend brief,—
+750,Mazaheri v Law Society of Ontario,Law Society Tribunal (ON) (Canada),Canada,12 June 2026,2026,Lawyer,Grok,"Fabricated Case Law (2) Misrepresented Case Law (1), Legal Norm (1)",Adverse Costs Order,31150 CAD
+751,Jason Wimberly v. Verizon New York Inc.,S.D. New York (USA),USA,12 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+752,Vargas v. MTA Bus Co.,SC New York (USA),USA,12 June 2026,2026,Lawyer,Implied,Fabricated Case Law (1),No sanction,—
+753,Otar Bennett v Trillium Health Partners,Ontario LRB (Canada),Canada,12 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+754,CIBC Mortgages Inc v Reina Flores,Manitoba C.A. (Canada),Canada,12 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),,—
+755,Nº 0004948-60.2026.8.16.0031,TJ Parana (Brazil),Brazil,12 June 2026,2026,Lawyer,Implied,Fabricated Case Law (1),Monetary Fine; Bar Referral,1 BRL ⓘ
+756,Habib & Anor v Secretary of State for the Home Department,Upper Tribunal (UK),UK,12 June 2026,2026,Lawyer,Implied,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (4),Order to Show Cause,—
+757,Estate of Rose Boehs et al. v. Oklahoma Department of Human Services et al.,W.D. Oklahoma (USA),USA,12 June 2026,2026,Lawyer,Implied,Fabricated Case Law (1),Warning,—
+758,Seoul E.D. Civil Case,Seoul E.D. (South Korea),South Korea,12 June 2026,2026,—,,—,,—
+759,Sara Cabrera Ávila et al. v. Cooperativa Multiactiva de Transportadores Flota Los Puertos Ltda. et al.,TS Cundinamarca y Amazonas (Colombia),Colombia,12 June 2026,2026,Lawyer,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Bar Referral,—
+760,"Quinteros v. Harbor Distributing, LLC",CA California (1d) (USA),USA,11 June 2026,2026,Lawyer,Implied,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (1),Monetary Sanction; Bar referral,6000 USD
+761,Myriane Béland v. Procureur général du Canada,Federal Court (Canada),Canada,11 June 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (5) Misrepresented Case Law (3),Monetary Sanction,500 USD
+762,Suki v. State of Israel,CD Lod (Israel),Israel,11 June 2026,2026,Lawyer,Implied,Fabricated Case Law (4),Warning,—
+763,CH v BD,CA Michigan (USA),USA,11 June 2026,2026,Pro Se Litigant,Implied,—,,—
+764,Villanueva v. Bowers,CA Arizona (1d) (USA),USA,11 June 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (3),Adverse Costs Order,1 USD ⓘ
+765,Conrado Poblete v Ontario Public Service Employees Union,ON LRB (Canada),Canada,11 June 2026,2026,Pro Se Litigant,Implied,Fabricated Exhibits or Submissions (1),Bar from filing without leave,—
+766,McCormick v. Texakoma Financial,E.D. Texas (USA),USA,11 June 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (3),Public Reprimand; Monetary Sanction; Firmwide citation review; CLE,6000 USD
+767,In re Carlos Eduardo Rodríguez Paniagua,Consejo Superior Notarial (Costa Rica),Costa Rica,11 June 2026,2026,Lawyer,Implied,False Quotes Case Law (7),Warning,—
+768,Sent. n. 1027/2026,Corte Suprema di Cassazione (Italy),Italy,11 June 2026,2026,Lawyer,Implied,Fabricated Case Law (3),Monetary Sanction; Adverse Costs Order,5000 EUR
+769,WCAT Decision A2501416,British Columbia WCAT (Canada),Canada,11 June 2026,2026,Pro Se Litigant,Google AI,Fabricated Exhibits or Submissions (1),,—
+770,Patent Case,Patent Court (South Korea),South Korea,11 June 2026,2026,—,,—,,—
+771,Henry County Schools et al. v. Grant et al.,CA Georgia (USA),USA,10 June 2026,2026,"Lawyer, Judge",Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Trial court's order vacated,—
+772,State of Iowa ex rel J.G. v. Mynesia A. Anderson,CA Iowa (USA),USA,10 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2) False Quotes Case Law (1),,—
+773,"Ifeoma Delliane Chinedu Obi v. Cook County, Illinois, et al. (2)",N.D. Illinois (USA),USA,10 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2),Monetary Sanction; Struck Filing,—
+774,In re Garcia-Martz,N.D. Indiana (Bankruptcy) (USA),USA,10 June 2026,2026,Lawyer,Implied,Fabricated Legal Norm (1) False Quotes Case Law (1) Misrepresented Case Law (2),Order to Show Cause,—
+775,Li v Nursing and Midwifery Board of Australia [2026] FCA 733,Federal Court (Australia),Australia,10 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+776,LiveVideo.AI Corp. v. Redstone,S.D. New York (USA),USA,9 June 2026,2026,Lawyer,Implied,"Fabricated Case Law (2), other (1)",Adverse Costs Order; Bar Referral,85056 USD
+777,Perry v. Merrick Bank Corporation,D. Arizona (USA),USA,9 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1),,—
+778,Tlingit Haida Tribal Business Corporation v. OnePromom,D. Colorado (USA),USA,9 June 2026,2026,Lawyer,Eve Legal,False Quotes Case Law (1),Order to show cause,—
+779,"Casey A. Gaddy v. Wood Brothers Bar, Inc., et al.",E.D. Pennsylvania (USA),USA,9 June 2026,2026,Pro Se Litigant,Unidentified,Fabricated Exhibits or Submissions (2) False Quotes Case Law (1) Misrepresented Exhibits or Submissions (2),Admonishment,—
+780,"Leafwell, Inc. v. The Doc App, Inc. (2)",M.D. Florida (USA),USA,9 June 2026,2026,Lawyer,Implied,Fabricated other (1) False Quotes Case Law (1) Misrepresented Case Law (1),Decline to add new sanctions,—
+781,Franciely da Silva Luz,TJ Parana (Brazil),Brazil,9 June 2026,2026,Lawyer,Unidentified,Fabricated Case Law (4),Bar Referral,—
+782,9232-6271 Québec inc. (Camping Ste-Justine),"Régie des alcools, des courses et des jeux du Québec (Canada)",Canada,9 June 2026,2026,Pro Se Litigant,Unidentified,Misrepresented Doctrinal Work (1),AI-generated memorandum struck,—
+783,"Bailey v. Sedgwick Claims Management Services, Inc.",W.D. Tennessee (USA),USA,8 June 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1) False Quotes Case Law (1),Order to correct motion,—
+784,Withers v. City of Aberdeen,N.D. Mississippi (USA),USA,8 June 2026,2026,Lawyer,First Drafts,Fabricated Case Law (6) False Quotes Case Law (1),Revoked pro hac vice; DQ resident attorneys from the case; Monetary Fine; Bar Referrals,8000 USD
+785,Wong v. Westendorf,BCCRT (Canada),Canada,8 June 2026,2026,Pro Se Litigant,Implied,Fabricated Legal Norm (1) Misrepresented Legal Norm (1),,—
+786,Sinclair v. Capital One Financial Corp.,D. New Jersey (USA),USA,8 June 2026,2026,Pro Se Litigant,Implied,—,Order to Explain,—
+787,Young v. Young,CA Minnesota (USA),USA,8 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Doctrinal Work (1) Misrepresented Case Law (1),Admonishment,—
+788,Allison v. Shutterfly LifeTouch LLC,N.D. Illinois (USA),USA,8 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Warning,—
+789,"Erica Whitesock v. Bird Global, Inc., and The City of Austin",Texas (USA),USA,8 June 2026,2026,Lawyer,Unidentified,Fabricated Legal Norm (1) Misrepresented Legal Norm (1),Monetary Sanction; Notice to Client,10000 USD
+790,Susan Bakshi v James Gibb Management Limited,Sheriff Appeal Court (UK),UK,8 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+791,"Principal, Woodland House School & Ors. v. Shakeel Ahmad Malik","HC Jammu & Kashmir and Ladakh, Srinagar (India)",India,6 June 2026,2026,Judge,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Court upheld the impugned order but flagged incorrect/untraceable citations,—
+792,"Kendall E. Scheer v. Scheer Farms, LLC",CA Kansas (USA),USA,5 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1),,—
+793,Garan Holdings Pty Ltd v Stonepoint Capital Management Pty Ltd (in liq) (No 2),NSW SC (Australia),Australia,5 June 2026,2026,Pro Se Litigant,Unidentified,"Fabricated Case Law (1), Exhibits or Submissions (1)",,—
+794,R.G. 48964/2025 (opposizione all'esecuzione),Trib. Milano (Italy),Italy,5 June 2026,2026,Lawyer,Implied,False Quotes Case Law (3),Impact on recoverable costs,—
+795,Mary McGreevy v. Adam Witkin,SC Oregon (USA),USA,4 June 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (2),Monetary Sanction; Brief Struck,500 USD
+796,Djybril Voukeng Djatsa v. Minister of Citizenship and Immigration,Federal Court (Canada),Canada,4 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (6),Application struck,—
+797,Washington v. Washington,CA Georgia (USA),USA,4 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2) False Quotes Case Law (1),Warning,—
+798,"Lafaye B. Brown v. James E. Clarke, et al.",CA Maryland (USA),USA,4 June 2026,2026,Pro Se Litigant,Implied,False Quotes Case Law (1),,—
+799,M. D... A. c. Département de l'Isère,TA Grenoble (France),France,4 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Legal Norm (1),Monetary Fine,200 EUR
+800,"Owens v. Select Portfolio Servicing, Inc.",E.D. New York (USA),USA,4 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1),Warning,—
+801,Kisha Peters v. Banner Health,5th Cir. CA (USA),USA,4 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning; Struck filing,—
+802,"Y.S. v. John Doe, et al.",D. Colorado (USA),USA,4 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Warning,—
+803,Malkeet Lnu v. Blanche,9th Cir. CA (USA),USA,3 June 2026,2026,Lawyer,Unidentified,Fabricated Case Law (7) False Quotes Case Law (4) Misrepresented Case Law (3),Monetary Sanction; 6-month Suspension; Notification Requirement; Bar Suspension,5000 USD
+804,"Wayne K. Smith, Sr. v. Polk County, et al.",W.D. North Carolina (USA),USA,3 June 2026,2026,Lawyer,Implied,False Quotes Case Law (2),Order to Show Cause,—
+805,"Euphoric, LLC et al. v. Westport Community Improvement District, et al.",W.D. Missouri (USA),USA,3 June 2026,2026,Lawyer,Implied,Misrepresented Case Law (9),Admonishment,—
+806,Abraham Okogun v The Minister of Citizenship and Immigration,Federal Court (Canada),Canada,3 June 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (2) Misrepresented Case Law (3),Adverse Costs Order,200 CAD
+807,Okogun v Canada,Federal Court (Canada),Canada,3 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+808,Ana Liria Parra Tirado and Gil Norberto Mateus Flórez v. Juzgado Segundo Civil del Circuito de Vélez,Corte Suprema de Justicia (Colombia),Colombia,3 June 2026,2026,Judge,Implied,"Fabricated Case Law (1) False Quotes Case Law (2) Misrepresented Case Law (2), Legal Norm (2)",Disciplinary Review,—
+809,Fadi El Bitar v. Julio Hernandez,W.D. Washington (USA),USA,2 June 2026,2026,Lawyer,Implied,False Quotes Case Law (2),Monetary Sanction,1000 USD
+810,Boatner v. Hickerson,CA Missouri (USA),USA,2 June 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (4),Monetary Sanction,10000 USD
+811,"Anthony Josue Grajales v. Santander Consumer USA Inc., et al.",M.D. North Carolina (USA),USA,2 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (1) Outdated Advice Overturned Case Law (1),Monetary Sanction; Case stayed until payment; Order to attach copies of any cited authorities to future pleadings,120 USD
+812,"Reaves Law Firm, PLLC v. Baker, Donelson, Bearman, Caldwell & Berkowitz, PC, et al.",W.D. Tennessee (USA),USA,2 June 2026,2026,Lawyer,Implied,Fabricated Case Law (2) False Quotes Case Law (2) Misrepresented Case Law (4),Adverse Costs Order; Bar Referral,45763 USD
+813,"Patrick C. Shaltry v. Donna Collins, et al.",E.D. Michigan (USA),USA,2 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),,—
+814,Tefera v. University of Ottawa,SCJ Ontario (Canada),Canada,2 June 2026,2026,Pro Se Litigant,Unidentified,—,Misuse taken into account for adverse costs order,10000 CAD
+815,Protection de la jeunesse,Québec CS (Canada),Canada,2 June 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Appeal rejected,—
+816,Marper Holdings Limited v. Foxpark Development Corporation,Ontario SCJ (Canada),Canada,2 June 2026,2026,Pro Se Litigant,Unidentified,"Misrepresented Case Law (2), other (1)",,—
+817,Heriberto Perez-Castillo v. Todd W. Blanche,7th Cir. CA (USA),USA,1 June 2026,2026,Lawyer,ChatGPT,"Fabricated Case Law (1) Misrepresented Case Law (1), Exhibits or Submissions (1)",Monetary Sanction; Admonishment; Bar Referral,4997 USD
+818,"Richard A. Cole v. Midland States Bank, et al.",D. Massachusetts (USA),USA,1 June 2026,2026,Pro Se Litigant,Unidentified,Misrepresented Legal Norm (1),Admonishment,—
+819,Branden Driver v. CNA Financial Corporation et al.,E.D. Wisconsin (USA),USA,1 June 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (1),Warning,—
+820,Wellington Hathshire Mortgage Investment Corp et al v. Russell,Ontario SCJ (Canada),Canada,1 June 2026,2026,Lawyer,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Warning,—
+821,"Wyszynski v. The Owners, Strata Plan BCS1721",BC CRT (Canada),Canada,1 June 2026,2026,Pro Se Litigant,Implied,Misrepresented Legal Norm (1),,—
+822,Sharei Torah v. Hendel,SC New York (USA),USA,1 June 2026,2026,Pro Se Litigant,Implied,"Fabricated Case Law (1), Exhibits or Submissions (1) False Quotes Case Law (1) Misrepresented Case Law (2)",Brief Struck; Adverse Costs Order,1 ⓘ
+823,"Jaclyn Cocco v. Rosario Palmieri, Jr.",SC Pennsylvania (USA),USA,29 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (2),,—
+824,Trauger v. Columbia County District Attorney's Office et al.,M.D. Pennsylvania (USA),USA,29 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (3) Misrepresented Case Law (2),Warning,—
+825,N° 0001439-38.2024.8.16.0049,TJ Parana (Brazil),Brazil,29 May 2026,2026,Lawyer,Implied,Fabricated Case Law (1),Monetary Fine,1 BRL ⓘ
+826,H. C. v. Contreras,CA California (5d) (USA),USA,28 May 2026,2026,"Lawyer, Judge",Implied,Fabricated Case Law (1) Misrepresented Legal Norm (1),Judgment reversed and remanded,—
+827,Blanes v. Stellers Jay Academy Inc.,BC CRT (Canada),Canada,28 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2) Misrepresented Case Law (1),Warning,—
+828,"Boyle, et al. v. Steven Kramer",E.D. Michigan (USA),USA,28 May 2026,2026,Pro Se Litigant,Implied,False Quotes Case Law (1),Warning,—
+829,"USA ex rels. v. Barton Associates, Inc.",1st Cir. CA (USA),USA,28 May 2026,2026,Lawyer,Implied,False Quotes Case Law (1) Misrepresented Case Law (1),,—
+830,"In re M.H., M.L., and M.H., Minors",CA Illinois (1d) (USA),USA,28 May 2026,2026,Lawyer,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Order to Show Cause,—
+831,Yehuda et al. v. G.G.A.B. Real Estate Initiative and Investments Ltd.,Ashdod Small Claims Court (Israel),Israel,28 May 2026,2026,Lawyer,Implied,Fabricated Legal Norm (1) False Quotes Legal Norm (1) Misrepresented Case Law (1),Monetary Sanction,2500 ILS
+832,KH (Re),Alberta CJ (Canada),Canada,28 May 2026,2026,Lawyer,Unidentified,Fabricated Case Law (2),Ordered self-report to the Law Society of Alberta,—
+833,Christian Lavell Jennings v. Vandergriff Honda,CA Texas (USA),USA,28 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (2),,—
+834,"Strategic Funding Source, Inc. v. STI-NY, LLC",SC New York (USA),USA,28 May 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1) Misrepresented Case Law (9),Adverse Costs Order,2000 USD
+835,EML (a pseudonym) v AFT (a pseudonym) [2026] VCC 734,County Court of Victoria (Australia),Australia,28 May 2026,2026,Lawyer,Implied,Fabricated Case Law (1) False Quotes Case Law (1),Bar Referral,—
+836,Roger Patel et al. v. Chandresh Patel et al.,W.D. Kentucky (USA),USA,28 May 2026,2026,Lawyer,Implied,Fabricated Case Law (1) False Quotes Case Law (3) Misrepresented Case Law (1),Warning,—
+837,Suwon D. monetary claims,Suwon D. (South Korea),South Korea,28 May 2026,2026,—,,—,,—
+838,"Innocent v. Meraki Installers, LLC",CA Florida (4d) (USA),USA,27 May 2026,2026,Lawyer,Implied,Fabricated Exhibits or Submissions (1),Bar Referral,—
+839,"Eclectic Synergy, LLC v. Seredin",CA Florida (4d) (USA),USA,27 May 2026,2026,Lawyer,Implied,Fabricated Case Law (1) Misrepresented Case Law (2),Order to Show Cause,—
+840,Robert Hinton Avery v. Danielle Beauzil,CA Florida (4d) (USA),USA,27 May 2026,2026,Pro Se Litigant,Unidentified,Fabricated Legal Norm (1) Misrepresented Case Law (1),Barred from filing save with Counsel,—
+841,"Williamson v. Meyers (derivatively on behalf of Equinix, Inc.)",D. Delaware (USA),USA,27 May 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1),Warning,—
+842,"Christ Apostolic Temple, Inc., Dwight Reed and Jordan Reed v. Demetrius Sinegal, et al.",CA Iowa (USA),USA,27 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Admonishment,—
+843,"Polanco v. Himalayan Real Estate LLC, et al.",E.D. New York (USA),USA,27 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+844,"Chen v. The Owners, Strata Plan LMS3094",Civil Resolution Tribunal (Canada),Canada,27 May 2026,2026,Pro Se Litigant,Implied,Fabricated Legal Norm (1),,—
+845,State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves,SC Oklahoma (USA),USA,27 May 2026,2026,Lawyer,ChatGPT,Fabricated Case Law (4) Misrepresented Case Law (1),Public reprimand,—
+846,SWSZ Holding v. SZ Global,SC Delaware (USA),USA,27 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),"Warning, leave to refile",—
+847,In the Matter of Kevin A. Julien v. Danielle M. Arthur,CA New York (USA),USA,27 May 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1),Monetary Sanction,250 USD
+848,Sentenza n. 00437/2026,T.A.R. Marche (Italy),Italy,27 May 2026,2026,Expert,Implied,Misrepresented Case Law (2),,—
+849,Diagnóstico Total S.A.S. v. Cardiovida Outsourcing S.A.S. and Fabilu S.A.S.,TS Barranquilla (Colombia),Colombia,27 May 2026,2026,Lawyer,Implied,Misrepresented Legal Norm (1),Warning,—
+850,William C. Maxwell v. Dakota Michael & Chelsey Smith,S.D. Indiana (USA),USA,26 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1),Monetary Sanction,1000 USD
+851,Hodges v. McGough Enterprises LLC,S.D. New York (USA),USA,26 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (5),Warning,—
+852,"Sample et al v. Hilton Worldwide Holdings, Inc",D. New Mexico (USA),USA,26 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1),Warning,—
+853,Jean-Paul B. Kalonji v. State of Indiana,CA Indiana (USA),USA,26 May 2026,2026,Pro Se Litigant,Implied,"Fabricated Case Law (1), Legal Norm (1) False Quotes Case Law (1) Misrepresented Case Law (1)",Admonishment,—
+854,"Guo v. Meade Motorcars, L.L.C.",CA Ohio (6d) (USA),USA,26 May 2026,2026,Pro Se Litigant,Deepseek,Fabricated Case Law (5),Monetary Sanction,100 USD
+855,In re M.A.L.B.,CA Ohio (4d) (USA),USA,26 May 2026,2026,Lawyer,Implied,Fabricated Case Law (1) False Quotes Legal Norm (1) Misrepresented Case Law (2),Appeal dismissed,—
+856,Eduardo José Clarete Riascos y otros v. Nación – Rama Judicial,Consejo de Estado (Colombia),Colombia,26 May 2026,2026,Lawyer,Implied,Fabricated Case Law (4),Bar Referral,—
+857,Manoel Tomaz Budal Filho v. Antonio Carlos Alves Lopes,TJ Parana (Brazil),Brazil,25 May 2026,2026,Lawyer,Implied,"Fabricated Case Law (1), Legal Norm (1)",Monetary Fine; Bar Referral,—
+858,Kings Roofing v. Fusion Works,CA Florida (6d) (USA),USA,22 May 2026,2026,Lawyer,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Order to Show Cause,—
+859,Re an Office-Holder; Cork v Smith,Chancery (UK),UK,22 May 2026,2026,Lawyer,Unidentified,Fabricated Legal Norm (3) Misrepresented Legal Norm (1),Public admonishment; SRA Referral,—
+860,Saqib Kafeel v. CJDropshipping,N.D. Illinois (USA),USA,22 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (1),,—
+861,A.T.W. v. Commonwealth of Kentucky,CA Kentucky (USA),USA,22 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1),OPINION AFFIRMING,—
+862,Sana Hazina Butler v. Fidelity Management & Research Company LLC,S.D. New York (USA),USA,22 May 2026,2026,Pro Se Litigant,Implied,Misrepresented Case Law (1),Warning,—
+863,"Whitaker v. The Owners, Strata Plan VIS1144",CRT (Canada),Canada,22 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),,—
+864,"Lagac v. Capital One, N.A.",C.D. California (USA),USA,22 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+865,QQQJ and National Disability Insurance Agency (NDIS),Administrative Review Tribunal (Australia),Australia,22 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (3) Misrepresented Case Law (4),,—
+866,Guestville Apartments Inc. and Michael Klein v. Pamelia Watt et al.,Ontario Landlord and Tenant Board (Canada),Canada,22 May 2026,2026,Lawyer,Unidentified,Misrepresented Legal Norm (1),Incorrect AI-generated argument disregarded,—
+867,That Xiong v. Minga Wofford (2),E.D. California (USA),USA,21 May 2026,2026,Lawyer,ChatGPT,Fabricated Case Law (3),No Sanctions in circumstances,—
+868,Maryia Sinkova v The Minister of Citizenship and Immigration,Federal Court (Canada),Canada,21 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (6),Memorandum struck from the Court record and removed,—
+869,Marie Pia Fazio v Canada Revenue Agency,Federal Court (Canada),Canada,21 May 2026,2026,Pro Se Litigant,Unidentified,Fabricated other (1),Adverse Costs Order,100 CAD
+870,Jackie L. Miller v. Regions Bank,N.D. Alabama (USA),USA,21 May 2026,2026,Lawyer,ChatGPT,False Quotes Case Law (4),DQ from case and court (6 months); Bar Referral,—
+871,Simmons v. Shahidul Islam,CA Tennessee (USA),USA,21 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),,—
+872,City of Shaker Heights v. Andre D. Thompson,CA Ohio (8d) (USA),USA,21 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2) Misrepresented Case Law (1),,—
+873,Dalton Gage Hill v. Oklahoma County Criminal Justice Authority (2),W.D. Oklahoma (USA),USA,21 May 2026,2026,Lawyer,Implied,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (1),Magistrate recommended sanctions,—
+874,Isaiah Hunter-Bey v. City of Cleveland Law Department,CA Ohio (8d) (USA),USA,21 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (2),Admonishment,—
+875,Chapel v. Americredit Financial Services & Experian,N.D. Alabama (USA),USA,21 May 2026,2026,Pro Se Litigant,Implied,False Quotes Case Law (2),Admonishment,—
+876,"Twigg v. BSN Sports, Inc., et al.",M.D. Pennsylvania (USA),USA,21 May 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (1),Order to Show Cause,—
+877,Lowrey v. City of Rio Rancho et al. (2),D. New Mexico (USA),USA,21 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (3),Warning (again),—
+878,"Arron v. Custer, et al.",S.D. Ohio (USA),USA,21 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Citation treated as unverified,—
+879,In re the Marriage of Amy Haddock and Justin Blu Haddock,DC Oklahoma (USA),USA,21 May 2026,2026,Lawyer,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Monetary Sanction; Bar Referral; Mandatory Audit of Firm Knowledge base; Adverse Costs Order,2000 USD
+880,Nyanjui & another v Nyanjui (Land Case Appeal E009 of 2025),Environment and Land Court at Thika (Kenya),Kenya,21 May 2026,2026,Lawyer,Implied,Misrepresented Case Law (1),Warning,—
+881,DE MOL v. Provincie Oost-Vlaanderen (RVVB-2526-0810),RvVb (Belgium),Belgium,21 May 2026,2026,Pro Se Litigant,Implied,"Fabricated Case Law (2), Legal Norm (2)",,—
+882,Sita v. Champlain Housing Trust,D. Vermont (USA),USA,21 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Adverse Costs Order,11799 USD
+883,Davis v. Marion County Juvenile Detention Center,S.D. Indiana (USA),USA,20 May 2026,2026,Lawyer,Fastcase,Fabricated Case Law (2),Monetary Sanction,2000 USD
+884,"Sherwood v. County of Botetourt, Virginia, et al.",W.D. Virginia (USA),USA,20 May 2026,2026,Lawyer,Implied,"Fabricated Case Law (4) Misrepresented Case Law (2), Legal Norm (1)",,—
+885,Landberg v City of New York,App. NY (2d) (USA),USA,20 May 2026,2026,Lawyer,Implied,—,Order to Show Cause,—
+886,"Brandy Dorsey v. Walter Livramento, III",CA Maryland (USA),USA,20 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (6) Misrepresented Case Law (1),Warning,—
+887,"Curtin v. Watts, et al.",M.D. North Carolina (USA),USA,20 May 2026,2026,Pro Se Litigant,Implied,False Quotes Case Law (2),Warning,—
+888,"Downing v. Dwayne Brown, et al.",11th Cir. CA (USA),USA,20 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1),Brief partly struck,—
+889,"Taiujuan Burches v. Equifax Information Services, LLC, et al.",E.D. Louisiana (USA),USA,20 May 2026,2026,Pro Se Litigant,Implied,AI-generated citations,Warning,—
+890,In re Nicholia Cherry-Crockette,D. New Jersey (Bankruptcy) (USA),USA,20 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),,—
+891,Ontario Securities Commission v Alli,Capital Markets Tribunal (Canada),Canada,20 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),,—
+892,Sarson v Fire and Rescue NSW (No 2),NSW IRComm (Australia),Australia,20 May 2026,2026,Pro Se Litigant,Implied,False Quotes Case Law (1) Misrepresented Case Law (1),Admonishment,—
+893,"Syreeta LaShawn McNeal v. Vera L. Calvin, et al.",E.D. Missouri (USA),USA,19 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Order to provide certification with every future filing,—
+894,"Chakma v. Sushi Katsuei, Inc.",S.D. New York (USA),USA,19 May 2026,2026,Lawyer,LexisNexis AI,Fabricated Doctrinal Work (1) Misrepresented Case Law (1),Monetary Sanction,2712 USD
+895,Ilyas (Re),SafeRoads Alberta (Canada),Canada,19 May 2026,2026,Lawyer,Implied,Fabricated Legal Norm (2) Misrepresented Case Law (1),,—
+896,REDACTED v. United States Citizenship and Immigration Services,D. Oregon (USA),USA,19 May 2026,2026,Lawyer,Implied,Fabricated Case Law (2),Allowed to correct filing,—
+897,Sentinel Community Services Pty Ltd v Clark Chesaites,NSW Personal Injury Commission (Australia),Australia,19 May 2026,2026,Pro Se Litigant,Unidentified,"Misrepresented Case Law (1), Legal Norm (2)",,—
+898,Herbert Brooks v. Lowes Home Centers LLC,W.D. Louisiana (USA),USA,18 May 2026,2026,Lawyer,Implied,False Quotes Case Law (7),Monetary Sanction; CLE,1000 USD
+899,Glenn Wilder and Others v. President & Fellows of Harvard College and Others,SC Massachussetts (USA),USA,18 May 2026,2026,Lawyer,MX2.law,—,Refusal to appear pro hac vice,—
+900,"Harris v. St. Peter Investors, LLC et al.",D. Minnesota (USA),USA,18 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2) False Quotes Case Law (3),Warning,—
+901,Estate of Claxton,CA Arizona (USA),USA,18 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+902,Requerimiento de la FNE contra Terminal Pacífico Sur S.A. y otras,Libre Competencia Tribunal (Chile),Chile,18 May 2026,2026,Lawyer,Implied,False Quotes Legal Norm (1),Monetary Sanction,—
+903,Golden Sphinx Limited v Itkin,Royal Court (Jersey) (UK),UK,18 May 2026,2026,Pro Se Litigant,Implied,"Fabricated Case Law (2), Legal Norm (1) Misrepresented Case Law (1)",Warning,—
+904,Waggeh v. Utility Workers Union of America Local 1-2 et al.,S.D. New York (USA),USA,16 May 2026,2026,Lawyer,Implied,—,Public Admonishment,—
+905,Nikko D’Ambrosio v. Meta Platforms Inc.,7th Cir. CA (USA),USA,15 May 2026,2026,Lawyer,Implied,Fabricated Legal Norm (1) False Quotes Case Law (1) Misrepresented Legal Norm (2),Order to Show Cause,—
+906,Brock et al. v. Hamilton County JFS Children Services et al.,S.D. Ohio (USA),USA,15 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+907,Bank of America v. Mapp,M.D. North Carolina (USA),USA,15 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Legal Norm (1),Order to Show Cause,—
+908,Leung v Omnia Inclusive Employment Solutions Ltd,Federal Court (Australia),Australia,15 May 2026,2026,Pro Se Litigant,ChatGPT,Fabricated Exhibits or Submissions (1),No sanctions,—
+909,Mercado E Açougue Sao Lucas Eireli v Pluxee Beneficios Brasil,TJ Parana (Brazil),Brazil,15 May 2026,2026,Lawyer,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Monetary Fine; Bar Referral,1 BRL ⓘ
+910,"In the Matter of Janelle Melissa Lewis, an attorney and counselor-at-law",App. Div. 1st Dept (NY) (USA),USA,14 May 2026,2026,Lawyer,Implied,Fabricated Case Law (1),Monetary Sanction; Bar Suspension,1500 USD
+911,ООО «Точка опоры» v. ООО «ЦСС»,West Siberian District AC (Russian Federation),Russian Federation,14 May 2026,2026,Lawyer,Implied,Fabricated Case Law (4) Misrepresented Case Law (1),Monetary Fine,50000
+912,"Stringer v. White Cap Supply Holdings, LLC",M.D. Florida (USA),USA,14 May 2026,2026,Pro Se Litigant,Implied,Fabricated Exhibits or Submissions (1) False Quotes Case Law (1) Misrepresented other (1),Order to Show Cause,—
+913,"Oscar Danilo Montealto Garcia v. Todd Lyons, et al.",C.D. California (USA),USA,14 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+914,Jones v. Department of the Army,Fed. Cir. (USA),USA,13 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (3),Warning,—
+915,"Jane Doe 1, et al. v. Mount Saint Mary High School Corporation",W.D. Oklahoma (USA),USA,13 May 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (1),Public reprimand; Notice to client; Bar Self-Referral,—
+916,Christopher Gleason v. Julie Marcus,CA Florida (2d) (USA),USA,13 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Warning,—
+917,Henri Giovani Morales Jimenez v. Christopher Shanahan,E.D. New York (USA),USA,13 May 2026,2026,Lawyer,Implied,Fabricated Case Law (1) Outdated Advice Overturned Case Law (1),Admonishment,—
+918,Joseph Guy v. AFGE,N.D. California (USA),USA,13 May 2026,2026,Lawyer,Claude,False Quotes Case Law (3),Order to Explain,—
+919,"World Kuk Sool Association, Inc v Alex Paul",IPO (UK),UK,13 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+920,In re: Latasha Transrina Kebe,S.D. Florida (USA),USA,13 May 2026,2026,Lawyer,Implied,Misrepresented Case Law (1),Monetary Sanction,2232 USD
+921,Pyle v. Glenn County Sheriff's Department,E.D. California (USA),USA,12 May 2026,2026,Pro Se Litigant,Implied,"Fabricated Exhibits or Submissions (1), other (1)",Warning,—
+922,Zena L. Powell v. The Borough of Bergenfield,D. New Jersey (USA),USA,12 May 2026,2026,Pro Se Litigant,Implied,False Quotes Case Law (1) Misrepresented Exhibits or Submissions (1),Order to Show Cause,—
+923,Jacobs v. Timberlake,CA Louisiana (5d) (USA),USA,12 May 2026,2026,Lawyer,Implied,Fabricated Case Law (1),Order to Show Cause,—
+924,J. T. c. Société de l'assurance automobile du Québec,QC TAQ (Canada),Canada,12 May 2026,2026,Pro Se Litigant,Implied,Misrepresented Legal Norm (1),,—
+925,Gully v Varghese,SC New York (USA),USA,12 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (3),Brief struck,—
+926,Sentenza n. 1352/2026,Corte d'Appello Bologna (Italy),Italy,12 May 2026,2026,Lawyer,Unidentified,False Quotes Case Law (2),Monetary Fine; Bar Referral,5000 EUR
+927,"Business Integra Technology Solutions, Inc.",GAO (USA),USA,12 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2) Misrepresented Case Law (2),Warning,—
+928,DeVore v. McCombie,N.D. Illinois (USA),USA,11 May 2026,2026,Lawyer,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Order to Explain,—
+929,Dorothea Bell v. Kelly Bell,SC Pennsylvania (USA),USA,11 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+930,"William Louis Armstrong, III v. City of Milwaukee",E.D. Wisconsin (USA),USA,11 May 2026,2026,Lawyer,Implied,Fabricated Case Law (1),"Court granted motion to file corrected reply brief, found no prejudice",—
+931,"Taiujuan Burches v. Equifax Information Services, LLC, et al.",E.D. Lousiana (USA),USA,11 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2) False Quotes Case Law (1) Misrepresented Case Law (1),Monetary Sanction,500 USD
+932,Order F26-38 – City of Vancouver,OIPC BC (Canada),Canada,11 May 2026,2026,Pro Se Litigant,Implied,Misrepresented Legal Norm (1),,—
+933,Broyles v. McNeal,CA Georgia (USA),USA,8 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+934,Samson v. Chartrand,Conseil de Discipline des Opticiens (Canada),Canada,8 May 2026,2026,Pro Se Litigant,,Fabricated Case Law (1),,—
+935,Kyne v. Ehima,SC Connecticut (USA),USA,8 May 2026,2026,Pro Se Litigant,Implied,"Fabricated Case Law (2), other (1)",,—
+936,Gussen v Swinburne University of Technology,Federal Court (Australia),Australia,8 May 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1),Warning,—
+937,"Secretary, Department of Communities and Justice v Burton (No 5)",NSW SC (Australia),Australia,8 May 2026,2026,Pro Se Litigant,Implied,False Quotes Case Law (2),Admonishment,—
+938,Applications by BGIS Pty Ltd,Fair Work Commission (Australia),Australia,8 May 2026,2026,Lawyer,Implied,Fabricated Legal Norm (3),,—
+939,Nº 0143435-40.2025.8.16.0000,TJ Parana (Brazil),Brazil,8 May 2026,2026,Lawyer,Implied,Fabricated Case Law (3),Monetary Fine; Bar Referral,3675 BRL
+940,"Coomer v. Lindell/MyPillow, Inc. (2)",D. Colorado (USA),USA,7 May 2026,2026,Lawyer,Unidentified,Misrepresented Case Law (1),Monetary Order,5000 USD
+941,"Kristina Crist v. Roy Chris West, et al.",W.D. Oklahoma (USA),USA,7 May 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1) Misrepresented Case Law (1),Public reprimand; Notice to client; Monetary Sanction,250 USD
+942,"Eric Tobler v. Stephen Tobler, et al.",E.D. Michigan (USA),USA,7 May 2026,2026,Pro Se Litigant,Implied,False Quotes Case Law (1),Warning,—
+943,Joshua Harris v. Pinnacle Bank (2),N.D. Mississippi (USA),USA,7 May 2026,2026,Pro Se Litigant,Unidentified,"Fabricated Case Law (3), Legal Norm (4) False Quotes Case Law (1) Misrepresented Legal Norm (3)",Case dismissed with prejudice as sanction,—
+944,Stokka v. Stokka,SC North Dakota (USA),USA,7 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Double costs awarded as sanction,1000 USD
+945,"Song Dow Lee, et al. v. HSBC Bank USA, National Association, et al.",C.D. California (USA),USA,7 May 2026,2026,Lawyer,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Order to Show Cause,—
+946,Danielle L. Neri v. Board of Education for Albuquerque Public Schools,D. New Mexico (USA),USA,7 May 2026,2026,Pro Se Litigant,Centient AI,"Fabricated Case Law (1), Exhibits or Submissions (1)",Warning,—
+947,Marriage of Nash,CA Colorado (USA),USA,7 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Monetary Sanction affirmed,1665 USD
+948,O'Bryan & Anor v Strod60 Pty Ltd (No 2) [2026] VBAB 33,Victoria BAB (Australia),Australia,7 May 2026,2026,Pro Se Litigant,Implied,"Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (1), Doctrinal Work (1)",Admonishment; Taken into account for adverse Cost Order,1 AUD ⓘ
+949,Tweedie v Edenbeck Ltd,Watford Employment Tribunal (UK),UK,7 May 2026,2026,"Lawyer, Paralegal",Unidentified,Fabricated Case Law (1) Misrepresented Case Law (2),,—
+950,Gregoire v. Board of Trustees of SF BART,N.D. California (USA),USA,6 May 2026,2026,Lawyer,Implied,Fabricated Case Law (1),Monetary Sanction; Serve Order on client and Bar; CLE,1000 USD
+951,Terrance Anthony Norris v. JPMorgan Chase Bank N.A.,E.D. New York (USA),USA,6 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (2),Warning,—
+952,Boersma v. Davenport,CA Oregon (USA),USA,6 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) Misrepresented Case Law (1),Monetary Sanction,500 USD
+953,Omar Rafique v The Commissioners for His Majesty's Revenue and Customs,UKFTT (Tax Chamber) (UK),UK,6 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (3) Misrepresented Case Law (2),Warning,—
+954,Murphy v Aspen Living Villages Pty Ltd,Family Court (Australia),Australia,6 May 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1),Admonishment,—
+955,Thalita Aparecida Araújo Rosa Campos v. Marcio Abreu Rosa,TJ Rio de Janeiro (Brazil),Brazil,6 May 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1),Monetary Fine; Bar Referral,1 BRL ⓘ
+956,Pooja Ramesh Singh v. Jammu & Kashmir Bank,Supreme Court (India),India,5 May 2026,2026,Judge,Implied,Fabricated Case Law (6),Ongoing,—
+957,Hannah Renee Payne v. The State,SC Georgia (USA),USA,5 May 2026,2026,"Prosecutor, Judge",Unidentified,Fabricated Case Law (2) Misrepresented Case Law (2),Admonishment; 6-month suspension from appearing before the Supreme Court; 12 hours CLE; trial court order vacated and case remanded,—
+958,"Jessica Fuller v. Hyde School, et al.",D. Maine (USA),USA,5 May 2026,2026,Lawyer,Claude or ChatGPT,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (1),CLE; Firm procedures and certification; Serve Order to plaintiff; Brief struck,—
+959,Krivaia v. Hungerford,B.C. SC (Canada),Canada,5 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2),,—
+960,"Moore v. MC Architects Inc., et al.",D. Hawai'i (USA),USA,5 May 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1),Monetary Sanction,1000 USD
+961,Seeto v. Kendall,D. Nevada (USA),USA,5 May 2026,2026,Pro Se Litigant,Implied,Fabricated other (1) False Quotes Case Law (1) Misrepresented Case Law (1),Warning,—
+962,"Van Deel v. A-Plus Contracting, LLC",Missouri CA (USA),USA,5 May 2026,2026,Lawyer,Implied,Fabricated Case Law (2),,—
+963,"Amanda Adams v. Allen Butler Construction, Inc.",CA Texas (USA),USA,5 May 2026,2026,Pro Se Litigant,Implied,"Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (1), Exhibits or Submissions (1)",,—
+964,Barber v. Morawa,CA Michigan (USA),USA,5 May 2026,2026,Lawyer,"Claude, ChatGPT, Westlaw, Lexis","Fabricated Case Law (1), Exhibits or Submissions (1)",Admonishment in court,—
+965,Tuyunuklu v Akmal [2026] UKUT 174 (LC),UKUT (Lands Chamber) (UK),UK,5 May 2026,2026,Pro Se Litigant,Implied,Misrepresented Case Law (1),,—
+966,"Randolph v. Erick Berscheid Trucking, LLC et al",D. Minnesota (USA),USA,5 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1),Warning,—
+967,"DOE, J. et al v. The Trustees of Columbia University",SC New York (USA),USA,5 May 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1),Counsel apologized,—
+968,Expediente 500013103003 2023 00280 00,Villavicencio (Colombia),Colombia,5 May 2026,2026,Lawyer,Implied,Fabricated Case Law (2),Warning,—
+969,"Regan Wilkes, et al. v. Canyons School District, et al.",D. Utah (USA),USA,4 May 2026,2026,Lawyer,Implied,Fabricated Case Law (3) Misrepresented Case Law (1),Order to Show Cause,7000 USD
+970,"Eliott Williamson v. TransUnion LLC, Experian Information Solutions, Inc.",11th Cir. CA (USA),USA,4 May 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (1),Affirmed on appeal earlier dismissal with prejudice,—
+971,"Devin A. Robinson v. Velosio, LLC",D. Maryland (USA),USA,4 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1),,—
+972,Ashish Yadav v. Anoshan Ahangama and Ahangama Law Professional Corporation,ON SCSM (Canada),Canada,4 May 2026,2026,Lawyer,Implied,"Fabricated Case Law (1) Misrepresented Case Law (2), Exhibits or Submissions (1)",,—
+973,Goh Chin Cheng v Choco Up SG Pte Ltd,High Court (Singapore),Singapore,4 May 2026,2026,Lawyer,Implied,False Quotes Case Law (1) Misrepresented Case Law (1),Monetary Sanction (not to be passed to client),900 SGD
+974,Resolución N.º 00377-2026 / Voto N.º 2026000377,TFU San José (Costa Rica),Costa Rica,4 May 2026,2026,Lawyer,Implied,Fabricated Legal Norm (1),Bar Referral,—
+975,Richard Paul Smith v. Verra Mobility Corporation et al.,M.D. Florida (USA),USA,1 May 2026,2026,Lawyer,ChatGPT,Fabricated Case Law (3) Misrepresented Case Law (1),Order to Notify Client,—
+976,Morton v. Cherkaoui,B.C. CA (Canada),Canada,1 May 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (1),Appeal dismissed and costs awarded,—
+977,Sherdena Rocky Ali v. Carlos Efre Idiokitas,CA Kentucky (USA),USA,1 May 2026,2026,Pro Se Litigant,Unidentified,Fabricated Case Law (2),Warning,—
+978,"Yasmani Gurri Rubio v. Markwayne Mullin, et al.",D. Maryland (USA),USA,1 May 2026,2026,Pro Se Litigant,Implied,False Quotes Case Law (5),Warning,—
+979,"Rasheem Carter, et al. v. UZGlobal LLC, et al.",D. New Mexico (USA),USA,1 May 2026,2026,Lawyer,Unidentified,Fabricated Case Law (4),Monetary Sanction; Bar Referral; CLE,—
+980,Chamberlain v. City of Albany,M.D. Georgia (USA),USA,1 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+981,Johnny Fuselier v. John S. Riscassi,S.D. Mississippi (USA),USA,1 May 2026,2026,Lawyer,Fastcase; Google AI,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (1),Admonishment,—
+982,Chen v. Goodmore Investments & Tawa,Supreme Court (New Zealand),New Zealand,1 May 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2) Misrepresented Case Law (1),,—
+983,Carpenters’ Regional Council v Wealthridge Construction Ltd et al.,Ontario LRB (Canada),Canada,1 May 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1),,—
+984,WCAT Decision A2500568,BC WCAT (Canada),Canada,1 May 2026,2026,Lawyer,Implied,Fabricated Legal Norm (2) Misrepresented Legal Norm (1),Warning,—
+985,"Drip Capital, Inc. v. SGM Socher Inc.",SC New York (USA),USA,1 May 2026,2026,Lawyer,Implied,Fabricated Case Law (2),Order to Show Cause,—
+986,LMT Property Investors Ltd v Revenue Scotland,Scotland Tax Chamber (UK),UK,1 May 2026,2026,Lawyer,Implied,Fabricated Case Law (1),,—
+987,Braun v. Day,N.D. Illinois (USA),USA,30 April 2026,2026,Lawyer,Implied,Fabricated Case Law (3),Show Cause Order,—
+988,Sana Hazina Butler v. Fidelity Management & Research Company LLC,S.D. New York (USA),USA,30 April 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (3) Misrepresented Case Law (2),Warning,—
+989,Mercy Wellington v. City of New York,S.D. New York (USA),USA,30 April 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Warning,—
+990,"Faisal Rahman v. Michael J. Burton, et al.",N.D. Illinois (USA),USA,30 April 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (2),Warning,—
+991,Jamal Berry v. Early Warning Services,E.D. Pennsylvania (USA),USA,30 April 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1) False Quotes Case Law (1) Misrepresented Case Law (1),Warning,—
+992,"Darrin L. Johnson, Jr. v. Nationstar Mortgage, LLC, et al.",D. Maryland (USA),USA,30 April 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),Order to Show Cause,—
+993,"Burnside v. Verdick, et al.",S.D. Iowa (USA),USA,30 April 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (6),Order to Show Cause,—
+994,Superb Motors Inc. et al. v. Anthony Deo et al.,E.D. New York (USA),USA,30 April 2026,2026,Lawyer,Implied,Fabricated Case Law (2),Monetary Sanction,1500 USD
+995,Eagle Township v. Shaun VanAlstine,CA Michigan (USA),USA,30 April 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (1),,—
+996,K.C. v. D.R.,CA Texas (USA),USA,30 April 2026,2026,Pro Se Litigant,Implied,Fabricated Case Law (3) False Quotes Case Law (1) Misrepresented Case Law (2),,—
+997,SNV Aviation Pvt Ltd v. ABS Tour and Travels,"District Judge (Commercial)-02, South-East, Saket Court (India)",India,30 April 2026,2026,Judge,Implied,Fabricated Case Law (1),Impugned judgment stayed and going to review,—
+998,"Ascent Management, Inc. et al v. Shell Oil Company et al","Montgomery CC, Ohio (USA)",USA,30 April 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1) Misrepresented Case Law (3),Adverse Costs Order,5237 USD
+999,Pham v Minister for Immigration and Citizenship [2026] FedCFamC2G 694,Federal Court (Australia),Australia,30 April 2026,2026,Lawyer,Unidentified,Fabricated Case Law (1),Admonishment & Warning,—
